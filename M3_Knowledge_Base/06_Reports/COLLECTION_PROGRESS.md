@@ -1,0 +1,57 @@
+# Collection Progress
+
+| Phase | Status | Evidence |
+|---|---|---|
+| 1 — Repository and workbook inspection | Complete | PHASE_1_INSPECTION_REPORT.md |
+| 2 — Knowledge architecture | Complete | PHASE_2_ARCHITECTURE_REPORT.md |
+| 3 — Source collection | Complete; 9 approved supplemental sources collected as web-only notes | SOURCE_COLLECTION_REPORT.md |
+| 4 — Source quality review | Complete; S06/S15 decisions updated and S21–S29 reviewed on the same eight criteria | SOURCE_QUALITY_REPORT.md and 01_Source_Catalog/SOURCE_QUALITY_REVIEW.md |
+| 5 — Curated knowledge (D04 pilot only) | Draft pilot complete; awaiting user review/approval | 03_Curated_Knowledge/D04_AI_ML_RAG/README.md and five D04-PILOT documents |
+| 6–9 | Not started | No later-phase artifacts |
+
+## Counts after original Phase 4 review and 2026-12-04 supplement
+
+- Original workbook sources reviewed: 20
+- Supplemental approved sources reviewed and collected: 9 (S21–S29)
+- Total source catalog records / research notes: 29 (26 web-only notes; 3 original files from 2 records retained)
+- Original source files downloaded: 3 (S07: README + LICENSE; S14: ASVS PDF)
+- Catalog quality status: Approved 3; Approved with limitations 26; Needs review 0; Rejected 0; Unavailable 0
+- Domain indexes: 9 (P0: 7; P1: 2)
+- Curated technical knowledge documents: 5 D04 pilot drafts (awaiting approval)
+- Evaluation questions copied into repository: 0
+- Ingestion metadata records: 0
+
+## Follow-up flags
+
+- S02: Resolved; v2.15 is the official current online edition; 25/30 Nov release-date inconsistency noted; v2.14 is previous; item licensing recorded.
+- S06: PostgreSQL 15 manual (currently 15.20) is Approved with limitations because the project requires 15+; exact ArchAI server major is unconfirmed and the catalog should be updated after team confirmation.
+- S15: OWASP LLM Top 10 2026 is now the catalog edition; 2025 is recorded as the previous edition.
+
+## 2026-12-03 follow-up
+
+- Created `D04_ADDITIONAL_SOURCE_PROPOSAL.md` with four D04 candidates and one D04/D08 candidate, each evaluated against the eight approved criteria. No source was added to the catalog or collected.
+- No additional D01 or D03 candidates proposed; existing coverage was judged sufficient absent a specific gap. BEIR is the proposed D08 cross-list.
+- At the time of this source-collection update, Phase 5 had not started; the current D04 pilot status is recorded below.
+
+## 2026-12-04 approved supplement
+
+- Added web-only research notes and eight-criteria reviews for S21 (D04-1 RAG survey), S22 (D04-2 foundational RAG paper), S23 (D04-3 NIST AI 600-1), and S24 (D04/D08-1 BEIR).
+- No originals, PDFs, code, or datasets were downloaded; all source notes are link/cite only.
+- Haystack D04-4 remains on hold: current Pipelines and Advanced RAG Agent pages are verified, but the specific page is not version-pinned and no documentation content license was verified. The repository's license configuration excludes `docs` and `docs-website`.
+- At proposal time, `D04_CHUNKING_EMBEDDINGS_HYBRID_PROPOSAL.md` contained five candidates. Subsequent approval and collection are recorded below as S25–S29.
+- At the time of this source-collection update, Phase 5 had not started; the current D04 pilot status is recorded below.
+
+
+## Phase 5 — D04 pilot (2026-12-04)
+
+- Created five original-worded draft documents in `03_Curated_Knowledge/D04_AI_ML_RAG/`: RAG basics, chunking, embeddings, hybrid retrieval, and citations/grounding.
+- Every draft includes doc_id, domain, source IDs and versions, access dates, license notes, `review_status: draft`, inline source citations, and common mistakes. Unresolved ArchAI-specific decisions are marked **needs verification**.
+- Added curated document IDs/paths to the source catalog for the twelve cited D04 source records. Updated the D04 domain README, source changelog, and this progress report.
+- No embeddings, evaluation questions, application code, or other-domain files were created or changed. Phase 5 remains limited to the D04 pilot pending approval.
+
+## 2026-12-04 approved P01–P05 collection
+
+- Added S25 (semantic chunking paper), S26 (LlamaIndex parsers), S27 (MTEB), S28 (Sentence Transformers), and S29 (Azure AI Search hybrid/RRF) to D04.
+- All five have access dates, canonical source links, license/reuse notes, and eight-criteria dispositions. All are Approved with limitations. No originals, code, datasets, or models were downloaded.
+- P01–P05 proposal is now resolved as collected; Haystack D04-4 remains held pending page/version/docs-license verification.
+- Current source status: 29 records; 3 Approved, 26 Approved with limitations, 0 Needs review. D04 has 12 catalog records. Phase 5 pilot status is recorded above: five D04 drafts awaiting review.

@@ -1,0 +1,28 @@
+# Missing Knowledge Report
+
+**As of:** 2026-12-04  
+This report identifies source-coverage gaps after collection and quality review. It does not create curated technical guidance.
+
+## Confirmed priority gaps
+
+### D04 — AI/ML Product Integration & RAG (P0)
+
+S21–S29 improve the RAG architecture, risk-management, retrieval-evaluation, chunking, embedding, and hybrid-retrieval baseline. Important topics remain thin or lack current, project-neutral evidence:
+
+- Document ingestion, extraction, and handling of mixed-structure files.
+- Chunking methods and evaluation, including metadata preservation and citation/provenance links.
+- Embedding selection and task-specific evaluation, including model/version/license and privacy choices.
+- Hybrid lexical/vector retrieval, fusion, filters, and reranking.
+- Provider-neutral integration and operational considerations for the planned PostgreSQL/pgvector stack.
+
+The approved five candidates (P01–P05) are now cataloged as S25–S29 and collected as web-only research notes. Their eight-criteria reviews appear in SOURCE_QUALITY_REVIEW.md. Haystack D04-4 remains held due to an unpinned documentation page version and unverified docs license.
+
+## Other comparatively sparse domains
+
+- **D01 (2 sources):** No additional candidate was recommended during the source review; revisit if the team identifies an uncovered requirements or project-discovery learning objective.
+- **D03 (2 sources):** Confirm ArchAI's PostgreSQL server major and update S06 to the matching manual if needed before version-specific guidance is curated.
+- **D08 (3 sources):** BEIR adds retrieval benchmarking, but it does not replace project-specific labeled tests or end-to-end answer-quality evaluation.
+
+## Boundary
+
+No additional sources beyond the nine explicitly approved S21–S29 supplements have been collected. No curated technical knowledge, embeddings, or RAG implementation has been created. Phase 5 awaits explicit approval.
