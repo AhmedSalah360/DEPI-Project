@@ -37,4 +37,3 @@ ASVS V16.2–V16.4 covers general logging, security events, and log protection. 
 
 - ArchAI’s secret store, encryption/key handling, retention policy, log access controls, and alert routing are not documented in the approved sources and require project verification.
 - File-upload types, size limits, storage locations, and scanning behavior need a separate implementation review; no ArchAI file-upload controls are asserted here.
-
