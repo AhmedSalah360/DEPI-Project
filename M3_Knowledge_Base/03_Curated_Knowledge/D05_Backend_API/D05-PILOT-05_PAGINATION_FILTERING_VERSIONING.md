@@ -25,14 +25,14 @@ OWASP API4 identifies unrestricted resource consumption as an API risk. Paginati
 
 DRF provides multiple versioning schemes. `URLPathVersioning` places the version in the URL path; the guide also discusses other schemes and project choices. This is framework behavior, not an ArchAI versioning decision. [S09, URLPathVersioning](https://www.django-rest-framework.org/api-guide/versioning/#urlpathversioning)
 
-HTTP idempotency describes whether repeating a request has the same intended effect. MDN lists GET, PUT, and DELETE as idempotent, while POST is not idempotent by default. This classification is relevant when clients retry after uncertain network outcomes; endpoint behavior and any idempotency-key design require a separate project decision. [S10, safe and idempotent methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods#safe_idempotent_and_cacheable_methods)
+HTTP idempotency describes whether repeating a request has the same intended effect. MDN lists GET, PUT, and DELETE as idempotent, while POST is not idempotent by default. This classification is relevant when clients retry after uncertain network outcomes; endpoint behavior and any idempotency-key design require a separate project decision. [S10, safe and idempotent methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods#safe_idempotent_and_cacheable_request_methods)
 
 ## Common mistakes
 
 - Returning unbounded collections without considering resource consumption. [S09, pagination](https://www.django-rest-framework.org/api-guide/pagination/#pagenumberpagination) · [S13, API4](https://api-security.owasp.org/editions/2023/en/0xa4-unrestricted-resource-consumption/)
 - Treating queryset filtering as a replacement for object-level authorization on retrieve, update, or delete operations. [S09, filtering](https://www.django-rest-framework.org/api-guide/filtering/#filtering-against-the-current-user) · [S09, object-level permission limitations](https://www.django-rest-framework.org/api-guide/permissions/#limitations-of-object-level-permissions)
 - Changing a versioning scheme without considering client compatibility. **Needs verification:** no ArchAI versioning scheme is selected here.
-- Retrying a non-idempotent operation as if the repeat were harmless. [S10, HTTP idempotency](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods#safe_idempotent_and_cacheable_methods)
+- Retrying a non-idempotent operation as if the repeat were harmless. [S10, HTTP idempotency](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods#safe_idempotent_and_cacheable_request_methods)
 - Assuming the reviewed sources cover background jobs, cache policy, or rate-limit values. **Needs verification:** those topics require project evidence or additional approved sources.
 
 ## References and provenance

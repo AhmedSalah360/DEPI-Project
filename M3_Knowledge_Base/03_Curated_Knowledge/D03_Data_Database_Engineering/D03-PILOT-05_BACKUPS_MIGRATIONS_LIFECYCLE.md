@@ -19,6 +19,8 @@ Continuous archiving supports point-in-time recovery when configured with a base
 
 ## Migration and lifecycle scope
 
+For Django-specific schema and data migration coverage, see [D05-PILOT-01 — Django models and migrations](../D05_Backend_API/D05-PILOT-01_DJANGO_MODELS_AND_MIGRATIONS.md).
+
 **Needs verification:** The approved D03 source set does not provide a complete migration workflow, migration tool guidance, or ArchAI-specific rollback strategy. No migration commands or project policies are asserted here; review those against approved project artifacts and a separately approved migration source before prescribing a method.
 
 Data retention, deletion, archival, and restore-testing policies are likewise project-specific. **Needs verification:** define owners, retention requirements, recovery time and recovery point objectives, and evidence from restore exercises using approved project policy and operational sources.

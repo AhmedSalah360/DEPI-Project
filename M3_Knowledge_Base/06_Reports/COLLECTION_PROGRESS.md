@@ -6,7 +6,7 @@
 | 2 — Knowledge architecture | Complete | PHASE_2_ARCHITECTURE_REPORT.md |
 | 3 — Source collection | Complete; 9 approved supplemental sources collected as web-only notes | SOURCE_COLLECTION_REPORT.md |
 | 4 — Source quality review | Complete; S06/S15 decisions updated and S21–S29 reviewed on the same eight criteria | SOURCE_QUALITY_REPORT.md and 01_Source_Catalog/SOURCE_QUALITY_REVIEW.md |
-| 5 — Curated knowledge (one P0 domain at a time) | D04 pilot approved; D02/D03 accepted as drafts; D05 pilot drafts complete and awaiting review | D02/D03/D05 domain indexes and pilot documents |
+| 5 — Curated knowledge (one P0 domain at a time) | D04 pilot approved; D02/D03 accepted as drafts; D05 pilot drafts complete and awaiting review; D07 pilot drafts complete and awaiting review | D02/D03/D05/D07 domain indexes and pilot documents |
 | 6–9 | Not started | No later-phase artifacts |
 
 ## Counts after original Phase 4 review and 2026-12-04 supplement
@@ -17,7 +17,7 @@
 - Original source files downloaded: 3 (S07: README + LICENSE; S14: ASVS PDF)
 - Catalog quality status: Approved 3; Approved with limitations 26; Needs review 0; Rejected 0; Unavailable 0
 - Domain indexes: 9 (P0: 7; P1: 2)
-- Curated technical knowledge documents: 20 total (5 D04 pilot documents approved; 5 D02 and 5 D03 pilot documents accepted as drafts; 5 D05 pilot drafts awaiting review)
+- Curated technical knowledge documents: 25 total (5 D04 pilot documents approved; 5 D02 and 5 D03 pilot documents accepted as drafts; 5 D05 and 5 D07 pilot drafts awaiting review)
 - Evaluation questions copied into repository: 0
 - Ingestion metadata records: 0
 
@@ -77,3 +77,9 @@
 - Every draft has the required metadata header, verified section-level citations to S08–S10 and cross-listed S13 where applicable, source versions, access date, license note, `review_status: draft`, common mistakes, and explicit **needs verification** items.
 - Added curated IDs and paths to S08, S09, S10, and S13 in the source catalog; updated the D05 domain README, changelog, global README, and this report. D05-PILOT-01 documents Django 5.2 schema and data migration coverage, closing the Django-specific migration knowledge gap while leaving ArchAI deployment policy open.
 - Also fixed the two requested D03 citation issues. No embeddings, evaluation questions, or application code were created. D07 is next by priority and has not started.
+## Phase 5 — D07 pilot (2026-12-05)
+
+- Created five original-worded D07 drafts using only approved sources S12–S15: threat modeling/verification; API authorization/data boundaries; prompt injection and RAG security; input/data/logging controls; supply chain/resource limits/exception handling.
+- Every draft has doc_id, domain, source IDs and versions, access date, license note, `review_status: draft`, citations, common mistakes, and explicit **needs verification** items. Web references link to the checked official OWASP risk-entry pages; ASVS references cite exact PDF pages from the preserved v5.0.0 file.
+- Prioritized S15 prompt injection and RAG security, with an explicit link to D04. ArchAI-specific isolation of project files and retrieved content is marked as needing verification.
+- Updated the D07 index, catalog links, changelog, global README, and this progress report. No new sources or downloads, embeddings, evaluation questions, or application code were created. The D07 pilot awaits review; D08 has not started.

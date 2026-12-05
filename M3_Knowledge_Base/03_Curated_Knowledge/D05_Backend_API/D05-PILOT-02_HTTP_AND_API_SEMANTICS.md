@@ -13,7 +13,7 @@ review_status: draft
 
 ## Method semantics matter to clients
 
-HTTP methods communicate the intended behavior of a request. MDN classifies methods by safety, idempotency, and cacheability: for example, GET is safe and idempotent, PUT and DELETE are idempotent but not safe, and POST is not idempotent by default. An API should not implement behavior that contradicts the method semantics clients rely on. [S10, HTTP methods — Safe, idempotent, and cacheable request methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods#safe_idempotent_and_cacheable_methods)
+HTTP methods communicate the intended behavior of a request. MDN classifies methods by safety, idempotency, and cacheability: for example, GET is safe and idempotent, PUT and DELETE are idempotent but not safe, and POST is not idempotent by default. An API should not implement behavior that contradicts the method semantics clients rely on. [S10, HTTP methods — Safe, idempotent, and cacheable request methods](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods#safe_idempotent_and_cacheable_request_methods)
 
 ## Status codes communicate outcomes
 
@@ -23,7 +23,7 @@ Status codes distinguish broad outcomes such as successful responses, client err
 
 ## Common mistakes
 
-- Treating POST as automatically idempotent or retry-safe. MDN classifies it as non-idempotent by default. [S10, HTTP methods — idempotency](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods#safe_idempotent_and_cacheable_methods)
+- Treating POST as automatically idempotent or retry-safe. MDN classifies it as non-idempotent by default. [S10, HTTP methods — idempotency](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods#safe_idempotent_and_cacheable_request_methods)
 - Using 401 and 403 interchangeably; MDN distinguishes unauthenticated requests from authenticated clients without access. [S10, 401](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/401) · [S10, 403](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/403)
 - Designing endpoint behavior without a consistent error contract. **Needs verification:** this pilot does not prescribe ArchAI's error payload or request identifiers.
 - Assuming MDN protocol descriptions decide project-specific API design choices. The sources describe HTTP behavior, not the complete API architecture.
