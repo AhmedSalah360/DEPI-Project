@@ -2,28 +2,28 @@
 
 **Priority:** P0 (preserved from the workbook)  
 **Scope:** Core  
-**Status:** Domain index only; no curated technical knowledge has been written.
+**Status:** Phase 5 pilot complete; five original-worded drafts await review.
 
 ## Workbook topics
 
-Unit/integration/API/end-to-end tests; test doubles; fixtures; test data; coverage; regression; acceptance criteria; retrieval precision/recall/MRR; faithfulness; answer relevance; robustness; evaluation datasets
+Unit/integration/API/end-to-end tests; test doubles; fixtures; test data; coverage; regression; acceptance criteria; retrieval precision/recall/MRR; faithfulness; answer relevance; robustness; evaluation datasets.
 
-## Project evidence and rationale
+## Pilot documents
 
-Proposal Stage 8; M3 evaluation responsibility; backend uses pytest.
+| Document | Coverage | Sources |
+|---|---|---|
+| [D08-PILOT-01 — pytest fixtures and parametrization](D08-PILOT-01_PYTEST_FIXTURES_AND_PARAMETRIZATION.md) | pytest 9.2.0 baseline, fixtures, scopes, parametrized tests | S16 |
+| [D08-PILOT-02 — Ragas metric groups](D08-PILOT-02_RAGAS_METRIC_GROUPS.md) | Ragas 0.4.4; retrieval and generated-answer metric groups | S17 |
+| [D08-PILOT-03 — BEIR retrieval benchmarks](D08-PILOT-03_BEIR_RETRIEVAL_BENCHMARKS.md) | BEIR v4, retrieval measures, limits and dataset licensing | S24 |
+| [D08-PILOT-04 — MTEB embedding evaluation](D08-PILOT-04_MTEB_EMBEDDING_EVALUATION.md) | Task-specific embedding evaluation and benchmark limits | S27 |
+| [D08-PILOT-05 — Evaluation layers and open decisions](D08-PILOT-05_EVALUATION_LAYERS_AND_OPEN_DECISIONS.md) | Evidence/version traceability and ArchAI-specific evaluation decisions | S16, S17, S24, S27 |
 
-## Workbook design note
+Every draft has the required metadata, citations, and a **Common mistakes** list with a source citation on each bullet. Ragas metric labels match the versioned 0.4.4 docs. Its metric groups here are separated by what they assess, as a reporting aid. BEIR section anchors were checked against the paper's table of contents; other web citations use direct source pages without fragment anchors.
 
-Separate retrieval metrics from generated-answer metrics; avoid one aggregate score without explanation.
+## Needs verification
 
-## Planned organization
+ArchAI's evaluation dataset, thresholds, metric subset, and CI integration remain unconfirmed. The planned 30 evaluation questions are not in the repository, so the pilot makes no question-coverage claim. No evaluations, questions, benchmarks, or application code were generated.
 
-- Concepts and terminology
-- Practical engineering techniques and examples
-- Decisions, trade-offs, common mistakes, and risks
-- ArchAI-specific implications
-- Knowledge gaps and reviewed source references
+## Collection status
 
-This README preserves the approved workbook taxonomy only. Future claims must trace to reviewed sources or clearly labeled project evidence.
-
-**Collection status:** Not started.
+Phase 5 D08 pilot: complete as draft, awaiting review. D04 remains approved and D02–D07 retain their prior draft/approval states. D01, D06, and D09 have no curated technical documents; no work on those domains was started in this pilot.

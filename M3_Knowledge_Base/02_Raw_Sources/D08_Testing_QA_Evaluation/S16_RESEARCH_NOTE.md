@@ -4,13 +4,13 @@
 **Publisher:** pytest maintainers  
 **Canonical source:** https://docs.pytest.org/en/stable/  
 **Version/date:** Stable docs; pytest 9.2.0 changelog entry dated 2026-10-27  
-**Access date:** 2026-12-02  
+**Access date:** 2026-12-05
 **Source type:** Testing framework documentation  
 **License/reuse:** pytest software is MIT-licensed; docs-specific reuse conditions not independently verified. Cite pages.
 
 ## Verification and collection status
 
-Official stable docs cover fixtures and parametrization. Project dev dependencies are unpinned; pin before version-specific claims.
+Official pytest 9.2.0 changelog entry dated 2026-10-27 was checked alongside the stable fixtures and parametrization guides. The project dev dependency is still unpinned; 9.2.0 is a documentation baseline, not a claim about ArchAI.
 
 **Collection method:** Web-only research note. No original file was downloaded or modified. This note is an original concise index, not a copy of source pages.
 

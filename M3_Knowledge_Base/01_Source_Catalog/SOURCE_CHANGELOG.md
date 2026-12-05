@@ -67,3 +67,9 @@ Other sources remain web-only notes because full-page reuse terms were unclear o
 | Date | Source IDs | Change | Evidence / notes |
 |---|---|---|---|
 | 2026-12-05 | S12–S15 | Created five D07 curated knowledge drafts | Threat modeling/verification; API authorization/data boundaries; prompt injection and RAG security; input/data/logging; supply chain/resource limits/failure handling. Exact OWASP risk-entry pages were checked before citation; ASVS references use exact pages in the preserved v5.0.0 PDF. ArchAI-specific file/data isolation is marked needs verification. Catalog maps sources to documents; D07 awaits review. No new sources, downloads, embeddings, evaluation questions, or code. |
+
+## Phase 5 D08 pilot addendum
+
+| Date | Source IDs | Change | Evidence / notes |
+|---|---|---|---|
+| 2026-12-05 | S16, S17, S24, S27 | Created five D08 curated knowledge drafts | pytest 9.2.0 and Ragas 0.4.4 cited as explicit baselines; Ragas metric labels preserve docs naming and are separated by evaluation target. BEIR anchors verified against the v4 paper contents. Each Common mistakes bullet is cited. The 30 questions are absent and no coverage claim is made; ArchAI dataset, thresholds, and CI remain needs verification. S27 is cross-listed to D08 with existing D04 links preserved. D08 awaits review; no tests/benchmarks/questions/code generated. |

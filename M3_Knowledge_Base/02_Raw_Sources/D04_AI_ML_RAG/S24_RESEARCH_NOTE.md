@@ -4,7 +4,7 @@
 **Authors/publisher:** Nandan Thakur et al.; NeurIPS 2021 Dataset and Benchmark Track; arXiv record  
 **Canonical source:** https://arxiv.org/abs/2104.08663  
 **Version/date:** arXiv v4, revised 2021-10-21; accepted at NeurIPS 2021  
-**Access date:** 2026-12-04  
+**Access date:** 2026-12-05
 **Source type:** Peer-reviewed information-retrieval benchmark paper  
 **License/reuse:** The arXiv paper record links CC BY-SA 4.0. Dataset rights vary by individual dataset; check each dataset license. Repository code licensing does not grant rights to the benchmark datasets.
 

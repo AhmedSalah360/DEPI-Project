@@ -6,7 +6,7 @@
 | 2 — Knowledge architecture | Complete | PHASE_2_ARCHITECTURE_REPORT.md |
 | 3 — Source collection | Complete; 9 approved supplemental sources collected as web-only notes | SOURCE_COLLECTION_REPORT.md |
 | 4 — Source quality review | Complete; S06/S15 decisions updated and S21–S29 reviewed on the same eight criteria | SOURCE_QUALITY_REPORT.md and 01_Source_Catalog/SOURCE_QUALITY_REVIEW.md |
-| 5 — Curated knowledge (one P0 domain at a time) | D04 pilot approved; D02/D03 accepted as drafts; D05 pilot drafts complete and awaiting review; D07 pilot drafts complete and awaiting review | D02/D03/D05/D07 domain indexes and pilot documents |
+| 5 — Curated knowledge (one P0 domain at a time) | D04 pilot approved; D02/D03 accepted as drafts; D05 pilot drafts complete and awaiting review; D07 pilot drafts complete and awaiting review; D08 pilot drafts complete and awaiting review | D02/D03/D05/D07/D08 domain indexes and pilot documents |
 | 6–9 | Not started | No later-phase artifacts |
 
 ## Counts after original Phase 4 review and 2026-12-04 supplement
@@ -17,8 +17,8 @@
 - Original source files downloaded: 3 (S07: README + LICENSE; S14: ASVS PDF)
 - Catalog quality status: Approved 3; Approved with limitations 26; Needs review 0; Rejected 0; Unavailable 0
 - Domain indexes: 9 (P0: 7; P1: 2)
-- Curated technical knowledge documents: 25 total (5 D04 pilot documents approved; 5 D02 and 5 D03 pilot documents accepted as drafts; 5 D05 and 5 D07 pilot drafts awaiting review)
-- Evaluation questions copied into repository: 0
+- Curated technical knowledge documents: 30 total (5 D04 pilot documents approved; 5 D02 and 5 D03 pilot documents accepted as drafts; 5 D05, D07, and D08 pilot drafts awaiting review)
+- Evaluation questions copied into repository: 0; the planned set of 30 questions is not present and has no coverage claim
 - Ingestion metadata records: 0
 
 ## Follow-up flags
@@ -83,3 +83,11 @@
 - Every draft has doc_id, domain, source IDs and versions, access date, license note, `review_status: draft`, citations, common mistakes, and explicit **needs verification** items. Web references link to the checked official OWASP risk-entry pages; ASVS references cite exact PDF pages from the preserved v5.0.0 file.
 - Prioritized S15 prompt injection and RAG security, with an explicit link to D04. ArchAI-specific isolation of project files and retrieved content is marked as needing verification.
 - Updated the D07 index, catalog links, changelog, global README, and this progress report. No new sources or downloads, embeddings, evaluation questions, or application code were created. The D07 pilot awaits review; D08 has not started.
+
+## Phase 5 — D08 pilot (2026-12-05)
+
+- Created five original-worded D08 drafts using only approved sources S16, S17, S24, and S27: pytest fixtures/parametrization; Ragas metrics; BEIR retrieval benchmarks; MTEB embedding evaluation; and evaluation layers/open decisions.
+- Version baselines are pinned in the drafts: pytest 9.2.0 and Ragas 0.4.4. Ragas metric labels preserve the versioned docs' exact names and separate retrieval-focused measures from answer-generation measures for reporting. BEIR section anchors were verified against the paper contents; remaining citations use direct source pages.
+- Each Common mistakes bullet has a citation. The 30 evaluation questions are not in the repository; no question coverage is claimed. ArchAI dataset, thresholds, and CI integration are explicitly marked **needs verification**.
+- Added D08 curated IDs/paths to S16, S17, S24, and S27; cross-listed S27 under D08 while preserving D04 mappings. Updated the D08 index, source notes/catalog, changelog, global README, and progress report.
+- No new sources/downloads, generated evaluation questions, executed benchmarks, embeddings, or application code were created. D08 awaits review; D01, D06, and D09 remain without curated documents and are proposed for later scope review only.

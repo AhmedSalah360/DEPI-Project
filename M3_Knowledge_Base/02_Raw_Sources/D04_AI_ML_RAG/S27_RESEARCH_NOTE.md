@@ -1,10 +1,10 @@
 # S27 — MTEB: Massive Text Embedding Benchmark
 
-**Domain:** D04  
+**Domains:** D04;D08
 **Authors/publisher:** Niklas Muennighoff, Nouamane Tazi, Loic Magne, Nils Reimers; EACL 2023, Association for Computational Linguistics  
 **Canonical source:** https://aclanthology.org/2023.eacl-main.148/  
 **Version/date:** May 2023; pp. 2014–2037; DOI 10.18653/v1/2023.eacl-main.148  
-**Access date:** 2026-12-04  
+**Access date:** 2026-12-05
 **Source type:** Peer-reviewed benchmark paper  
 **License/reuse:** ACL Anthology states post-2016 material is CC BY 4.0. Dataset and model licenses are separate; check those individually. No paper, dataset, or model was downloaded.
 
