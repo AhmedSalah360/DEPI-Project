@@ -33,7 +33,7 @@ The approved D02 sources do not establish a specific modular-monolith method. **
 ## Common mistakes
 
 - Drawing boundaries only around technical layers while ignoring business capabilities and change drivers. [S04, Microservices](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#microservices) · [S04, style selection](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#architecture-styles-as-constraints)
-- Sharing data across independently owned services while expecting full service autonomy. [S04, Microservices](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#architecture-styles-as-constraints)
+- **Inference:** Sharing data across independently owned services may weaken the autonomy described for microservices; Microsoft states the service/data ownership characteristics, while this consequence is an architectural inference. [S04, Microservices](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#microservices)
 - Assuming event-driven communication guarantees delivery or ordering; the source identifies these as design challenges. [S04, Event-driven](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#event-driven-architecture)
 - Decomposing into distributed services without accounting for monitoring, deployment, consistency, and operational complexity. [S04, Microservices](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#microservices) · [S04, style challenges](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#consider-challenges-and-benefits)
 

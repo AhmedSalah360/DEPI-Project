@@ -47,3 +47,10 @@ Other sources remain web-only notes because full-page reuse terms were unclear o
 | Date | Source IDs | Change | Evidence / notes |
 |---|---|---|---|
 | 2026-12-05 | S03–S05 | Created five D02 curated knowledge drafts | Drivers/quality attributes; architecture styles; boundaries/dependencies; quality trade-offs; decisions/evolution. Original wording with inline citations, source versions, access dates, and license notes. Catalog links source IDs to draft IDs/paths. No other domains, embeddings, evaluation questions, or application code changed. Pilot awaits approval. |
+
+## Phase 5 D02 citation correction and D03 pilot addendum
+
+| Date | Source IDs | Change | Evidence / notes |
+|---|---|---|---|
+| 2026-12-05 | S03–S05 | Corrected D02 citations after pilot acceptance | D02 is accepted as draft. Fixed the S04 microservices citation to the Microservices section and labeled the implication as an inference; linked AWS governance/evolution claims to their exact sections; spot-checked SEI/ATAM claims and linked the precise software-architecture page or report pages. D02 README now notes the three-source base and potential need for a vendor-neutral counterweight. |
+| 2026-12-05 | S06–S07 | Created five D03 curated knowledge drafts | Relational modeling; transactions/concurrency; indexes/query plans; JSONB/vector data; backups/migrations/data lifecycle. Catalog now maps S06/S07 to D03 docs and preserves existing S07 D04 mappings. No embeddings, evaluation questions, or code created. |

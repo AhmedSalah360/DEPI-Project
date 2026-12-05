@@ -2,7 +2,7 @@
 
 **Priority:** P0 (preserved from the workbook)  
 **Scope:** Core  
-**Status:** Phase 5 pilot — five curated knowledge drafts created; awaiting review/approval.
+**Status:** Phase 5 pilot — five curated knowledge drafts accepted as draft.
 
 ## Workbook topics
 
@@ -20,8 +20,8 @@ Each draft uses original wording, cites the approved D02 sources, includes commo
 
 ## Source limitations and open topics
 
-S03 and S04 are vendor-authored, so their framework-specific advice is identified as such. S05 includes an older foundational ATAM report. The reviewed D02 source set does not give a complete serverless or modular-monolith treatment; these topics remain **needs verification**.
+The D02 pilot rests on three approved sources (S03–S05). S03 and S04 are vendor-authored, so their framework-specific advice is identified as such; a vendor-neutral architecture source may be useful in a later approved source-gap phase. S05 includes an older foundational ATAM report. The reviewed D02 source set does not give a complete serverless or modular-monolith treatment; these topics remain **needs verification**.
 
 ## Scope boundary
 
-This is the D02 pilot only. No other domain was edited. No embeddings, evaluation questions, or application code were created. Further Phase 5 work remains one domain at a time and awaits approval of this pilot.
+This is the D02 pilot only. No other domain was edited as part of the D02 pilot. No embeddings, evaluation questions, or application code were created. The D02 draft rests on three sources; a vendor-neutral architecture source may be useful during a later approved source-gap phase.

@@ -26,7 +26,7 @@ The Microsoft list is a selected set of cloud application styles and is not exha
 
 ## Compare by drivers, not labels
 
-Compare styles through their constraints, dependency boundaries, deployment characteristics, and operating trade-offs. Microsoft recommends identifying business drivers and prioritizing architecture characteristics, then validating and refining the selection. SEI's ATAM overview frames architecture evaluation as analysis of trade-offs among quality attributes. [S04, style selection](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#architecture-styles-as-constraints) · [S05, ATAM](https://www.sei.cmu.edu/library/the-architecture-tradeoff-analysis-method/)
+Compare styles through their constraints, dependency boundaries, deployment characteristics, and operating trade-offs. Microsoft recommends identifying business drivers and prioritizing architecture characteristics, then validating and refining the selection. SEI's ATAM report describes evaluating architectural decisions through quality-attribute scenarios and trade-offs. [S04, style selection](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#architecture-styles-as-constraints) · [S05, ATAM report pp. 1, 3](https://www.sei.cmu.edu/library/file_redirect/1998_005_001_16646.pdf#page=14)
 
 The reviewed D02 sources do not provide a complete treatment of **serverless** as a style or a detailed method for a **modular monolith**. Both topics are **needs verification**; this pilot makes no recommendation about them. [S03, Architecture Center](https://aws.amazon.com/architecture/) · [S04, Architecture styles](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/) · [S05, Software Architecture](https://www.sei.cmu.edu/software-architecture/)
 
@@ -43,6 +43,6 @@ The reviewed D02 sources do not provide a complete treatment of **serverless** a
 |---|---|---|---|
 | S03 | AWS Architecture Center; Framework updated 2026-11-16; accessed 2026-12-03 | AWS docs terms; blanket reuse license unverified | [Architecture Center](https://aws.amazon.com/architecture/) |
 | S04 | Living Azure Architecture Center; accessed 2026-12-03 | Microsoft Learn terms/page notices; cite/link only | [Architecture styles](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/) |
-| S05 | Living SEI index; ATAM report dated 1998-07-01; accessed 2026-12-03 | Rights vary by report; no blanket reuse license | [Software Architecture](https://www.sei.cmu.edu/software-architecture/) |
+| S05 | Living SEI page; ATAM report CMU/SEI-98-TR-008 dated 1998-07-01; accessed 2026-12-03 | Rights vary by report; no blanket reuse license | [Software Architecture overview](https://www.sei.cmu.edu/software-architecture/) · [ATAM report p. 3](https://www.sei.cmu.edu/library/file_redirect/1998_005_001_16646.pdf#page=14) |
 
 **Needs verification:** Serverless characteristics, modular-monolith guidance, and ArchAI's selected style are not established by this source set.

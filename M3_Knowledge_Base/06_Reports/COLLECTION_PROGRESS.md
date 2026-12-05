@@ -6,7 +6,7 @@
 | 2 — Knowledge architecture | Complete | PHASE_2_ARCHITECTURE_REPORT.md |
 | 3 — Source collection | Complete; 9 approved supplemental sources collected as web-only notes | SOURCE_COLLECTION_REPORT.md |
 | 4 — Source quality review | Complete; S06/S15 decisions updated and S21–S29 reviewed on the same eight criteria | SOURCE_QUALITY_REPORT.md and 01_Source_Catalog/SOURCE_QUALITY_REVIEW.md |
-| 5 — Curated knowledge (one P0 domain at a time) | D04 pilot approved; D02 pilot drafts complete and awaiting review | D04 and D02 domain indexes and pilot documents |
+| 5 — Curated knowledge (one P0 domain at a time) | D04 pilot approved; D02 accepted as draft; D03 pilot drafts complete and awaiting review | D02/D03 domain indexes and pilot documents |
 | 6–9 | Not started | No later-phase artifacts |
 
 ## Counts after original Phase 4 review and 2026-12-04 supplement
@@ -17,7 +17,7 @@
 - Original source files downloaded: 3 (S07: README + LICENSE; S14: ASVS PDF)
 - Catalog quality status: Approved 3; Approved with limitations 26; Needs review 0; Rejected 0; Unavailable 0
 - Domain indexes: 9 (P0: 7; P1: 2)
-- Curated technical knowledge documents: 10 total (5 D04 pilot documents approved; 5 D02 pilot drafts awaiting review)
+- Curated technical knowledge documents: 15 total (5 D04 pilot documents approved; 5 D02 pilot documents accepted as draft; 5 D03 pilot drafts awaiting review)
 - Evaluation questions copied into repository: 0
 - Ingestion metadata records: 0
 
@@ -47,14 +47,14 @@
 - Created five original-worded draft documents in `03_Curated_Knowledge/D04_AI_ML_RAG/`: RAG basics, chunking, embeddings, hybrid retrieval, and citations/grounding.
 - Every draft includes doc_id, domain, source IDs and versions, access dates, license notes, `review_status: draft`, inline source citations, and common mistakes. Unresolved ArchAI-specific decisions are marked **needs verification**.
 - Added curated document IDs/paths to the source catalog for the twelve cited D04 source records. Updated the D04 domain README, source changelog, and this progress report.
-- No embeddings, evaluation questions, or application code were created. At that point Phase 5 was limited to the D04 pilot; D02 work is recorded in the dated entry below.
+- No embeddings, evaluation questions, or application code were created. At that point Phase 5 was limited to the D04 pilot; subsequent domain work is recorded in the dated entries below.
 
 ## 2026-12-04 approved P01–P05 collection
 
 - Added S25 (semantic chunking paper), S26 (LlamaIndex parsers), S27 (MTEB), S28 (Sentence Transformers), and S29 (Azure AI Search hybrid/RRF) to D04.
 - All five have access dates, canonical source links, license/reuse notes, and eight-criteria dispositions. All are Approved with limitations. No originals, code, datasets, or models were downloaded.
 - P01–P05 proposal is now resolved as collected; Haystack D04-4 remains held pending page/version/docs-license verification.
-- At this point: 29 source records; 3 Approved, 26 Approved with limitations, 0 Needs review. D04 has 12 catalog records. The D04 pilot now has five approved documents; the D02 pilot disposition is recorded below.
+- At this point: 29 source records; 3 Approved, 26 Approved with limitations, 0 Needs review. D04 has 12 catalog records and five approved pilot documents; D02 disposition is recorded below.
 
 
 ## Phase 5 — D02 pilot (2026-12-05)
@@ -62,4 +62,11 @@
 - Created five original-worded D02 drafts: architecture drivers/quality attributes; architecture styles; boundaries/dependencies; quality trade-offs; and decisions/evolution.
 - Each draft has the required metadata header, inline citations, source versions, access dates, license notes, common mistakes, and explicit **needs verification** items.
 - Added curated IDs and paths to S03–S05 in the source catalog; updated the D02 domain index, changelog, global README, and this report.
-- No other domain files were modified. No embeddings, evaluation questions, or application code were created. D02 awaits review; D03 is next by priority and has not started.
+- No other domain files were modified during the D02 pilot. No embeddings, evaluation questions, or application code were created. D02 was accepted as draft; D03 was next by priority at that point.
+
+## Phase 5 — D03 pilot (2026-12-05)
+
+- Created five original-worded drafts: relational modeling; transactions/concurrency; indexes/query plans; JSONB/vector data; backups/migrations/data lifecycle.
+- Each draft has the required metadata header, inline citations to approved sources S06 and/or S07, source versions, access date, license note, `review_status: draft`, common mistakes, and explicit **needs verification** markers for unsupported or project-specific claims.
+- Added curated document IDs/paths to S06 and S07 in the source catalog; updated the D03 domain README, changelog, global README, and this report. S07's existing D04 links were preserved.
+- Scope was limited to D02 corrections and D03 documentation/catalog/progress changes. No embeddings, evaluation questions, or application code were created. D05 is next by collection priority and has not started.

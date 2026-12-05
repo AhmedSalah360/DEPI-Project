@@ -2,7 +2,7 @@
 
 **Priority:** P0 (preserved from the workbook)  
 **Scope:** Core  
-**Status:** Domain index only; no curated technical knowledge has been written.
+**Status:** Phase 5 pilot — five curated knowledge drafts created; awaiting review/approval.
 
 ## Workbook topics
 
@@ -26,4 +26,16 @@ Distinguish general database concepts from project-specific PostgreSQL implement
 
 This README preserves the approved workbook taxonomy only. Future claims must trace to reviewed sources or clearly labeled project evidence.
 
-**Collection status:** Not started.
+## Pilot documents
+
+1. [Relational tables, keys, and constraints](D03-PILOT-01_RELATIONAL_MODELING.md)
+2. [Transactions and concurrent work](D03-PILOT-02_TRANSACTIONS_AND_CONCURRENCY.md)
+3. [Indexes and query plans](D03-PILOT-03_INDEXES_AND_QUERY_PLANS.md)
+4. [JSONB and vector data](D03-PILOT-04_JSONB_AND_VECTOR_DATA.md)
+5. [Backups, migrations, and data lifecycle](D03-PILOT-05_BACKUPS_MIGRATIONS_LIFECYCLE.md)
+
+The drafts use original wording, cite S06 (PostgreSQL 15 manual) and S07 (pgvector v0.8.7) where applicable, include common mistakes, and mark unsupported project-specific topics as **needs verification**. The exact ArchAI PostgreSQL server major and pgvector availability remain unconfirmed. Migration, normalization, retention, and operational recovery policies need further approved sources or project evidence.
+
+## Scope boundary
+
+This is the D03 pilot only. No other domain was curated during this step. No embeddings, evaluation questions, or application code were created.

@@ -15,9 +15,9 @@ review_status: draft
 
 ## Trade-offs are part of architecture
 
-The SEI describes ATAM as a structured method for understanding trade-offs in software-intensive architectures. Its overview explains that modifiability, security, performance, and availability can interact; improving one may worsen another. [S05, ATAM overview](https://www.sei.cmu.edu/library/the-architecture-tradeoff-analysis-method/)
+The SEI describes ATAM as a structured method for understanding trade-offs in software-intensive architectures. The report explains that quality attributes can interact through architectural elements, producing trade-off points. [S05, ATAM report p. 3](https://www.sei.cmu.edu/library/file_redirect/1998_005_001_16646.pdf#page=14)
 
-AWS positions a Well-Architected review as a constructive conversation about decisions rather than an audit. The framework provides questions for reviewing cloud workloads against expected qualities and identifying improvement areas. [S03, Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html)
+AWS describes its Well-Architected review as a constructive conversation about architectural decisions, not an audit mechanism; this is AWS's framing of its own review process. [S03, Framework overview](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html)
 
 Microsoft's pattern catalog also notes that patterns introduce trade-offs across framework pillars. It recommends selecting patterns because their problem statement fits a workload constraint, not because a technology is preferred. [S04, Cloud design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns/)
 
@@ -26,16 +26,16 @@ Microsoft's pattern catalog also notes that patterns introduce trade-offs across
 This short discussion aid is derived from the approved sources; it is **not a full ATAM procedure**:
 
 1. State the architecture decision and workload constraint being examined. [S04, Select a pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/#select-a-pattern)
-2. Identify the quality attributes that matter and where they might conflict. [S05, ATAM overview](https://www.sei.cmu.edu/library/the-architecture-tradeoff-analysis-method/)
+2. Identify the quality attributes that matter and where they might conflict. [S05, ATAM report p. 3](https://www.sei.cmu.edu/library/file_redirect/1998_005_001_16646.pdf#page=14)
 3. Compare candidate structures against those qualities and name introduced risks and operating costs. [S04, pattern trade-offs](https://learn.microsoft.com/en-us/azure/architecture/patterns/) · [S03, pillars](https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html)
-4. Record assumptions and what operational evidence could challenge them; revisit the choice as requirements and measured behavior change. [S03, Evolutionary architecture](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html) · [S05, Software Architecture](https://www.sei.cmu.edu/software-architecture/)
+4. Record assumptions and what operational evidence could challenge them; revisit the choice as requirements and measured behavior change. This is a pilot synthesis of AWS guidance to use data and update architecture artifacts as a workload evolves, not a prescribed review procedure. [S03, Evolutionary architecture](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html#evolutionary-architecture) · [S05, Software Architecture overview](https://www.sei.cmu.edu/software-architecture/)
 
 The 1998 ATAM report is a foundational method reference, not evidence that its examples reflect ArchAI's current deployment. **Needs verification:** formal ATAM steps and project-specific quality scenarios should be checked against the full report and current workload evidence before use.
 
 ## Common mistakes
 
-- Treating a review as a pass/fail audit instead of a discussion to surface trade-offs and risks. [S03, Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html)
-- Optimizing one quality attribute and overlooking the effects on others. [S05, ATAM overview](https://www.sei.cmu.edu/library/the-architecture-tradeoff-analysis-method/)
+- Treating an AWS Well-Architected review as a pass/fail audit; AWS characterizes its review as a constructive conversation, not an audit mechanism. [S03, Framework overview](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html)
+- Optimizing one quality attribute and overlooking the effects on others. [S05, ATAM report p. 3](https://www.sei.cmu.edu/library/file_redirect/1998_005_001_16646.pdf#page=14)
 - Selecting a pattern because a platform supports it rather than because it fits the workload. [S04, Select a pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/#select-a-pattern)
 - Assuming a pattern eliminates distributed-system risks; Microsoft says patterns mitigate concerns but do not remove underlying misconceptions. [S04, Cloud design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns/)
 
@@ -43,8 +43,8 @@ The 1998 ATAM report is a foundational method reference, not evidence that its e
 
 | ID | Edition / access date | License note | Source |
 |---|---|---|---|
-| S03 | AWS Well-Architected Framework updated 2026-11-16; accessed 2026-12-03 | AWS docs terms; blanket reuse license unverified | [Framework](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html) |
+| S03 | AWS Well-Architected Framework updated 2026-11-16; accessed 2026-12-03 | AWS docs terms; blanket reuse license unverified | [Framework overview](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html); [Evolutionary architecture section](https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html#evolutionary-architecture) |
 | S04 | Living Azure Architecture Center; accessed 2026-12-03 | Microsoft Learn terms/page notices; cite/link only | [Cloud design patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns/) |
-| S05 | ATAM report CMU/SEI-98-TR-008, 1998-07-01; accessed 2026-12-03 | Per-report rights; no blanket reuse license | [ATAM record](https://www.sei.cmu.edu/library/the-architecture-tradeoff-analysis-method/) |
+| S05 | ATAM report CMU/SEI-98-TR-008, 1998-07-01; accessed 2026-12-03 | Per-report rights; no blanket reuse license | [ATAM report, quality-attribute interactions and trade-offs (report p. 3)](https://www.sei.cmu.edu/library/file_redirect/1998_005_001_16646.pdf#page=14) |
 
 **Needs verification:** ArchAI quality scenarios, targets, evidence, and review cadence have not been established by this pilot.
