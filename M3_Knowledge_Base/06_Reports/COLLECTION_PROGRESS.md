@@ -7,7 +7,9 @@
 | 3 — Source collection | Complete; 9 approved supplemental sources collected as web-only notes | SOURCE_COLLECTION_REPORT.md |
 | 4 — Source quality review | Complete; S06/S15 decisions updated and S21–S29 reviewed on the same eight criteria | SOURCE_QUALITY_REPORT.md and 01_Source_Catalog/SOURCE_QUALITY_REVIEW.md |
 | 5 — Curated knowledge (one P0 domain at a time) | D04 pilot approved; D02/D03 accepted as drafts; D05 and D07 pilots complete as drafts; D08 original pilot accepted as draft plus two requested supplements; D01 pilot complete as four drafts | Domain indexes, pilot documents, and source catalog links |
-| 6–9 | Not started | No later-phase artifacts |
+| 6 — Evaluation preparation | Complete as draft; 30 original cases preserved, 73 additions, 10 Arabic translations marked unverified | 04_Evaluation/PHASE_6_EVALUATION_PREPARATION_REPORT.md |
+| 7 — Metadata preparation | Complete as draft; source, document, domain, chunk schema and manifest files created | 05_Metadata/*.json |
+| 8–9 | Not started | No later-phase work in this update |
 
 ## Counts after original Phase 4 review and 2026-12-04 supplement
 
@@ -18,9 +20,9 @@
 - Catalog quality status: Approved 3; Approved with limitations 26; Needs review 0; Rejected 0; Unavailable 0
 - Domain indexes: 9 (P0: 7; P1: 2)
 - Curated technical knowledge documents: 36 total (5 D04 pilot documents approved; 5 D02 and 5 D03 pilot documents accepted as drafts; 5 D05 and 5 D07 drafts; 7 D08 drafts including two supplements; 4 D01 drafts)
-- Evaluation questions copied into repository: 0; the planned set of 30 questions is not present and has no coverage claim. Arabic/multilingual evaluation is recorded as a gap in MISSING_KNOWLEDGE_REPORT.md; no sources were added.
-- Ingestion metadata records: 0
-- Domains without curated documents: D06 and D09. No work on those domains or Phase 6 was started in this update.
+- Evaluation dataset: 30 original workbook cases (Q01–Q30) preserved, 73 added draft cases (Q031–Q103) grounded in curated docs, and 10 unverified Arabic translations. Seventeen original cases need human review; see the Phase 6 report. No evaluation was run.
+- Ingestion metadata records: 0; source/document/domain metadata and a draft chunk schema exist, but no chunk records or embeddings were created.; source/document/domain metadata and a draft chunk schema exist, but no chunk records or embeddings were created.
+- Domains without curated documents: D06 and D09; both remain unstarted.
 
 ## 2026-12-05 — D08 supplement and D01 pilot
 
@@ -99,3 +101,12 @@
 - Each Common mistakes bullet has a citation. The 30 evaluation questions are not in the repository; no question coverage is claimed. ArchAI dataset, thresholds, and CI integration are explicitly marked **needs verification**.
 - Added D08 curated IDs/paths to S16, S17, S24, and S27; cross-listed S27 under D08 while preserving D04 mappings. Updated the D08 index, source notes/catalog, changelog, global README, and progress report.
 - No new sources/downloads, generated evaluation questions, executed benchmarks, embeddings, or application code were created. D08 awaits review; D01, D06, and D09 remain without curated documents and are proposed for later scope review only.
+
+
+
+## Phase 6 — Evaluation and metadata preparation (2026-12-05)
+
+- Preserved Q01–Q30 IDs, original wording and original answer/source proposals. Reviewed answer points use only current curated support; 17 unsupported or partly supported originals are marked `needs human review` with a missing domain/evidence note.
+- Expanded to 103 English draft cases (30 original + 73 additions) grounded only in existing curated docs; added 10 linked Arabic translations marked unverified.
+- Created draft metadata for 29 sources, 36 documents, nine domains, a chunk metadata schema and a manifest. D06/D09 remain unstarted; no additions were made for those domains.
+- No new sources, benchmarks, embeddings, model selection, or application code.

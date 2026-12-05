@@ -24,8 +24,8 @@ Every draft has the required metadata, citations, and a **Common mistakes** list
 
 ## Needs verification
 
-ArchAI's evaluation dataset, thresholds, metric subset, and CI integration remain unconfirmed. The planned 30 evaluation questions are not in the repository, so the pilot makes no question-coverage claim. No evaluations, questions, benchmarks, or application code were generated.
+ArchAI's scoring thresholds, metric subset, and CI integration remain unconfirmed. Phase 6 now preserves the original 30 questions and adds draft cases, but no evaluation has been run and no coverage claim is made. Arabic translations remain unverified.
 
 ## Collection status
 
-Phase 5 D08: original pilot accepted as draft; requested two-document supplement is complete as draft. No tests, evaluation questions, benchmarks, embeddings, or application code were generated. D01 received a separate four-document pilot. D06 and D09 still have no curated technical documents.
+Phase 5 D08: original pilot accepted as draft; requested two-document supplement is complete as draft. No tests, benchmark runs, embeddings, or application code were created. D01 received a separate four-document pilot. D06 and D09 still have no curated technical documents.

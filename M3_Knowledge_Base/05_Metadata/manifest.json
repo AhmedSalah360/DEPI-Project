@@ -1,0 +1,102 @@
+{
+  "status": "draft",
+  "schema_version": "0.1-draft",
+  "created_at": "2026-12-05",
+  "source_workbook": "M3_Knowledge_Base_Preparation.xlsx",
+  "source_catalog_records": 29,
+  "curated_documents": 36,
+  "original_questions": 30,
+  "expanded_additions": 73,
+  "english_cases": 103,
+  "arabic_unverified_translations": 10,
+  "human_review_original_question_ids": [
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q06",
+    "Q09",
+    "Q10",
+    "Q11",
+    "Q12",
+    "Q14",
+    "Q15",
+    "Q17",
+    "Q18",
+    "Q22",
+    "Q23",
+    "Q25",
+    "Q29",
+    "Q30"
+  ],
+  "embedding_generation": "not_performed",
+  "model_selection": "not_performed",
+  "application_code": "not_modified",
+  "d06_d09_curation": "not_started",
+  "artifacts": [
+    {
+      "path": "04_Evaluation/arabic_question_subset.csv",
+      "sha256": "3617710a08013e55bd13c87e98bf23c43b53d267f5b1062d7df8ef07dea3ad9a",
+      "bytes": 5570
+    },
+    {
+      "path": "04_Evaluation/arabic_question_subset.json",
+      "sha256": "23a69bd9999dd5765af9b6e17fe7f81d7f8ee54c11b2f0301610e4523771964e",
+      "bytes": 11279
+    },
+    {
+      "path": "04_Evaluation/evaluation_dataset.csv",
+      "sha256": "d1316c748d54f1e167ca428e7cc286563eedad0bd26c5f92e4c5fb3c801ab710",
+      "bytes": 41611
+    },
+    {
+      "path": "04_Evaluation/evaluation_dataset.json",
+      "sha256": "e9b11b2c46f50d844f66562e7ec7154428d9b80a1e5d0c9d6f48ad083cc06c87",
+      "bytes": 97360
+    },
+    {
+      "path": "04_Evaluation/evaluation_methodology.md",
+      "sha256": "85bb8f7ce5cf3565ba313f363a32222da2cdfa73ad5e2383ad5cc71f95bac048",
+      "bytes": 1605
+    },
+    {
+      "path": "04_Evaluation/initial_30_questions.csv",
+      "sha256": "54eb96d9c879f58572badf8aa81906d8747d742522418aa0eb9c0dbdb6f42d54",
+      "bytes": 19012
+    },
+    {
+      "path": "04_Evaluation/initial_30_questions.json",
+      "sha256": "b5a51a224715a38665cbf012060be55ff10fad275edd9a63e925150820cbce4c",
+      "bytes": 38821
+    },
+    {
+      "path": "04_Evaluation/PHASE_6_EVALUATION_PREPARATION_REPORT.md",
+      "sha256": "4c20c7066fa35ab021a805b6e51a3951180e479f66deba8935f975123728c3c9",
+      "bytes": 7315
+    },
+    {
+      "path": "04_Evaluation/README.md",
+      "sha256": "f18566d78ea8f1b82cfa98e945ca63942d8774ebb156dc5d813b09f66ac609b4",
+      "bytes": 820
+    },
+    {
+      "path": "05_Metadata/chunks_metadata_schema.json",
+      "sha256": "335938308b78d5f38a69278ffbb491ff357ce2a7f3fc0766f1d06c880228e4fe",
+      "bytes": 3236
+    },
+    {
+      "path": "05_Metadata/documents.json",
+      "sha256": "627dfff4b1ce2fd9a2a457822ba7605a6832b827d8f12236160d3921950d7eee",
+      "bytes": 52140
+    },
+    {
+      "path": "05_Metadata/domains.json",
+      "sha256": "c0fe522fe908b93445393998f4d54019195a4a607eeccb378264e97bbbc9ad02",
+      "bytes": 9051
+    },
+    {
+      "path": "05_Metadata/sources.json",
+      "sha256": "7a376be704b93fc19049d94df80f5454e5e94a548716fd30e9a20bbe0a755bcb",
+      "bytes": 28519
+    }
+  ]
+}

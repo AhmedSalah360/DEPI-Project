@@ -27,4 +27,4 @@ BEIR’s limitations matter when interpreting results: its paper notes that the 
 ## Needs verification
 
 - ArchAI’s evaluation corpus, query set, relevance labels, retrieval metrics, and any use of BEIR data require separate selection and rights review.
-- The 30 evaluation questions are not in the repository; this document makes no claim about question coverage.
+- The Phase 6 draft preserves the 30 original evaluation questions, but this document makes no claim that they cover ArchAI's retrieval behavior; no evaluation has been run.

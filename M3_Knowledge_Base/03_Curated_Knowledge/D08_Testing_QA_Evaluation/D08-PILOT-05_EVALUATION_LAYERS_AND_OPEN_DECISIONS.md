@@ -33,5 +33,5 @@ A useful run record should identify framework and metric versions, input dataset
 
 - ArchAI’s evaluation dataset, labels, data splits, thresholds, evaluator models, and metric subset are not defined in these sources and need team approval.
 - CI integration, gating behavior, execution cost, and how failures block merges require repository and team verification.
-- The planned 30 evaluation questions are not in the repository. No question-coverage or dataset-coverage claim is made here.
+- Phase 6 preserves the 30 original evaluation questions and adds draft cases, but none have been run or validated for coverage; see the Phase 6 evaluation report. No question-coverage claim is made here.
 - pytest 9.2.0 and Ragas 0.4.4 are cited baselines only; the project dependency versions remain to be confirmed.
