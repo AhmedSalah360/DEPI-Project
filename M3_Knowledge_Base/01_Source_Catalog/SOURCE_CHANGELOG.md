@@ -54,3 +54,10 @@ Other sources remain web-only notes because full-page reuse terms were unclear o
 |---|---|---|---|
 | 2026-12-05 | S03–S05 | Corrected D02 citations after pilot acceptance | D02 is accepted as draft. Fixed the S04 microservices citation to the Microservices section and labeled the implication as an inference; linked AWS governance/evolution claims to their exact sections; spot-checked SEI/ATAM claims and linked the precise software-architecture page or report pages. D02 README now notes the three-source base and potential need for a vendor-neutral counterweight. |
 | 2026-12-05 | S06–S07 | Created five D03 curated knowledge drafts | Relational modeling; transactions/concurrency; indexes/query plans; JSONB/vector data; backups/migrations/data lifecycle. Catalog now maps S06/S07 to D03 docs and preserves existing S07 D04 mappings. No embeddings, evaluation questions, or code created. |
+
+## Phase 5 D03 citation fixes and D05 pilot addendum
+
+| Date | Source IDs | Change | Evidence / notes |
+|---|---|---|---|
+| 2026-12-05 | S06 | Corrected two D03 citations after pilot acceptance | The §13.3/§13.5 retry guidance now links separately to the exact deadlocks and serialization-failure sections. The unique-row-identifier statement now explicitly attributes that wording to PostgreSQL 15 §5.1 and links the primary-key section for the recommended constraint. |
+| 2026-12-05 | S08–S10, S13 | Created five D05 curated knowledge drafts | Django models/migrations; HTTP semantics; serializers/validation/errors; authentication/authorization/CSRF/API security; pagination/filtering/versioning. Verified section-level links before citation, including Django schema/data migrations and cross-listed OWASP API Security 2023 risks. Catalog maps the sources to D05 docs. D02/D03 are accepted as drafts; D05 awaits review. No embeddings, evaluation questions, or application code created. |

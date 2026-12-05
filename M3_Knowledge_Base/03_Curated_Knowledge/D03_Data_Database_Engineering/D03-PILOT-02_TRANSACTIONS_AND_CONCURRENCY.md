@@ -15,13 +15,13 @@ review_status: draft
 
 A transaction groups multiple database steps into one all-or-nothing operation. Its intermediate updates are not visible to other concurrent transactions, and a failure before completion prevents those steps from taking effect. PostgreSQL's tutorial uses a multi-row bank transfer to illustrate why related updates belong in one transaction. [S06, PostgreSQL 15 §3.4 Transactions](https://www.postgresql.org/docs/15/tutorial-transactions.html)
 
-Transaction isolation controls what concurrent work can observe. PostgreSQL documents Read Committed, Repeatable Read, and Serializable levels, along with explicit locking and deadlocks. Applications using stronger isolation must handle serialization failures where they occur. [S06, PostgreSQL 15 §13.2 Transaction Isolation](https://www.postgresql.org/docs/15/transaction-iso.html) · [S06, §13.5 Serialization Failure Handling](https://www.postgresql.org/docs/15/mvcc-serialization-failure-handling.html)
+Transaction isolation controls what concurrent work can observe. PostgreSQL documents Read Committed, Repeatable Read, and Serializable levels, along with explicit locking and deadlocks. Applications using stronger isolation must handle serialization failures where they occur. [S06, PostgreSQL 15 §13.2 Transaction Isolation](https://www.postgresql.org/docs/15/transaction-iso.html) · [S06, PostgreSQL 15 §13.5 Serialization Failure Handling](https://www.postgresql.org/docs/15/mvcc-serialization-failure-handling.html)
 
 ## Practical reasoning prompts
 
 - Identify the complete business operation and keep its database changes in the same transaction when they must succeed or fail together. [S06, PostgreSQL 15 §3.4 Transactions](https://www.postgresql.org/docs/15/tutorial-transactions.html)
 - Decide what concurrent reads and writes must be allowed to observe; select an isolation level based on those semantics, not only on a default. [S06, PostgreSQL 15 §13.2 Transaction Isolation](https://www.postgresql.org/docs/15/transaction-iso.html)
-- Plan for retry or conflict handling when the chosen isolation or locking strategy can produce serialization failures or deadlocks. [S06, PostgreSQL 15 §13.3 and §13.5](https://www.postgresql.org/docs/15/mvcc.html)
+- Plan for retry or conflict handling when the chosen isolation or locking strategy can produce serialization failures or deadlocks. [S06, PostgreSQL 15 §13.3 Explicit Locking — Deadlocks](https://www.postgresql.org/docs/15/explicit-locking.html#LOCKING-DEADLOCKS) · [S06, PostgreSQL 15 §13.5 Serialization Failure Handling](https://www.postgresql.org/docs/15/mvcc-serialization-failure-handling.html)
 
 **Needs verification:** The suitable isolation policy, retry behavior, transaction boundaries, and long-running job strategy for ArchAI require project-specific analysis and tests.
 

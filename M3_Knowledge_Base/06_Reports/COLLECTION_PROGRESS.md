@@ -6,7 +6,7 @@
 | 2 — Knowledge architecture | Complete | PHASE_2_ARCHITECTURE_REPORT.md |
 | 3 — Source collection | Complete; 9 approved supplemental sources collected as web-only notes | SOURCE_COLLECTION_REPORT.md |
 | 4 — Source quality review | Complete; S06/S15 decisions updated and S21–S29 reviewed on the same eight criteria | SOURCE_QUALITY_REPORT.md and 01_Source_Catalog/SOURCE_QUALITY_REVIEW.md |
-| 5 — Curated knowledge (one P0 domain at a time) | D04 pilot approved; D02 accepted as draft; D03 pilot drafts complete and awaiting review | D02/D03 domain indexes and pilot documents |
+| 5 — Curated knowledge (one P0 domain at a time) | D04 pilot approved; D02/D03 accepted as drafts; D05 pilot drafts complete and awaiting review | D02/D03/D05 domain indexes and pilot documents |
 | 6–9 | Not started | No later-phase artifacts |
 
 ## Counts after original Phase 4 review and 2026-12-04 supplement
@@ -17,7 +17,7 @@
 - Original source files downloaded: 3 (S07: README + LICENSE; S14: ASVS PDF)
 - Catalog quality status: Approved 3; Approved with limitations 26; Needs review 0; Rejected 0; Unavailable 0
 - Domain indexes: 9 (P0: 7; P1: 2)
-- Curated technical knowledge documents: 15 total (5 D04 pilot documents approved; 5 D02 pilot documents accepted as draft; 5 D03 pilot drafts awaiting review)
+- Curated technical knowledge documents: 20 total (5 D04 pilot documents approved; 5 D02 and 5 D03 pilot documents accepted as drafts; 5 D05 pilot drafts awaiting review)
 - Evaluation questions copied into repository: 0
 - Ingestion metadata records: 0
 
@@ -54,7 +54,7 @@
 - Added S25 (semantic chunking paper), S26 (LlamaIndex parsers), S27 (MTEB), S28 (Sentence Transformers), and S29 (Azure AI Search hybrid/RRF) to D04.
 - All five have access dates, canonical source links, license/reuse notes, and eight-criteria dispositions. All are Approved with limitations. No originals, code, datasets, or models were downloaded.
 - P01–P05 proposal is now resolved as collected; Haystack D04-4 remains held pending page/version/docs-license verification.
-- At this point: 29 source records; 3 Approved, 26 Approved with limitations, 0 Needs review. D04 has 12 catalog records and five approved pilot documents; D02 disposition is recorded below.
+- At this point: 29 source records; 3 Approved, 26 Approved with limitations, 0 Needs review. D04 has 12 catalog records and five approved pilot documents; later domain dispositions are recorded below.
 
 
 ## Phase 5 — D02 pilot (2026-12-05)
@@ -70,3 +70,10 @@
 - Each draft has the required metadata header, inline citations to approved sources S06 and/or S07, source versions, access date, license note, `review_status: draft`, common mistakes, and explicit **needs verification** markers for unsupported or project-specific claims.
 - Added curated document IDs/paths to S06 and S07 in the source catalog; updated the D03 domain README, changelog, global README, and this report. S07's existing D04 links were preserved.
 - Scope was limited to D02 corrections and D03 documentation/catalog/progress changes. No embeddings, evaluation questions, or application code were created. D05 is next by collection priority and has not started.
+
+## Phase 5 — D05 pilot (2026-12-05)
+
+- Created five original-worded drafts: Django models/migrations; HTTP/API semantics; serialization/validation/errors; authentication/authorization/CSRF/API security; pagination/filtering/versioning.
+- Every draft has the required metadata header, verified section-level citations to S08–S10 and cross-listed S13 where applicable, source versions, access date, license note, `review_status: draft`, common mistakes, and explicit **needs verification** items.
+- Added curated IDs and paths to S08, S09, S10, and S13 in the source catalog; updated the D05 domain README, changelog, global README, and this report. D05-PILOT-01 documents Django 5.2 schema and data migration coverage, closing the Django-specific migration knowledge gap while leaving ArchAI deployment policy open.
+- Also fixed the two requested D03 citation issues. No embeddings, evaluation questions, or application code were created. D07 is next by priority and has not started.

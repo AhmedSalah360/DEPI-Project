@@ -2,7 +2,7 @@
 
 **Priority:** P0 (preserved from the workbook)  
 **Scope:** Core  
-**Status:** Domain index only; no curated technical knowledge has been written.
+**Status:** Phase 5 pilot — five curated knowledge drafts created; awaiting review/approval.
 
 ## Workbook topics
 
@@ -26,4 +26,16 @@ Use Django/DRF as primary examples; FastAPI only for comparison.
 
 This README preserves the approved workbook taxonomy only. Future claims must trace to reviewed sources or clearly labeled project evidence.
 
-**Collection status:** Not started.
+## Pilot documents
+
+1. [Django models and migrations](D05-PILOT-01_DJANGO_MODELS_AND_MIGRATIONS.md)
+2. [HTTP semantics for API endpoints](D05-PILOT-02_HTTP_AND_API_SEMANTICS.md)
+3. [Serialization, validation, and API errors](D05-PILOT-03_SERIALIZATION_VALIDATION_ERRORS.md)
+4. [Authentication, authorization, CSRF, and API security](D05-PILOT-04_AUTHORIZATION_CSRF_API_SECURITY.md)
+5. [Pagination, filtering, and API versioning](D05-PILOT-05_PAGINATION_FILTERING_VERSIONING.md)
+
+The drafts use original wording, cite the approved D05 sources (S08–S10 and cross-listed S13), include common mistakes, and mark unsupported or project-specific matters as **needs verification**. Django migration coverage is documented from S08; this does not set ArchAI's migration deployment policy. DRF is rolling and the exact installed version remains unpinned.
+
+## Scope boundary
+
+This is the D05 pilot only. No embeddings, evaluation questions, or application code were created.
