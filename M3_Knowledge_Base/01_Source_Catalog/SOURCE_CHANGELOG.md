@@ -40,3 +40,10 @@ Other sources remain web-only notes because full-page reuse terms were unclear o
 | Date | Source IDs | Change | Evidence / notes |
 |---|---|---|---|
 | 2026-12-04 | S07, S15, S17, S21–S29 (D04-mapped subset) | Created five D04 curated knowledge drafts | RAG basics, chunking, embeddings, hybrid retrieval, citations/grounding; original wording with inline citations; source versions, access dates, and license notes included. Catalog now links source IDs to draft IDs/paths. No embeddings, evaluation questions, or application code created. Pilot awaits approval. |
+
+
+## Phase 5 D02 pilot addendum
+
+| Date | Source IDs | Change | Evidence / notes |
+|---|---|---|---|
+| 2026-12-05 | S03–S05 | Created five D02 curated knowledge drafts | Drivers/quality attributes; architecture styles; boundaries/dependencies; quality trade-offs; decisions/evolution. Original wording with inline citations, source versions, access dates, and license notes. Catalog links source IDs to draft IDs/paths. No other domains, embeddings, evaluation questions, or application code changed. Pilot awaits approval. |
