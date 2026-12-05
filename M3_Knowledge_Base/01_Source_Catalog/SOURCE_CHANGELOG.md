@@ -73,3 +73,11 @@ Other sources remain web-only notes because full-page reuse terms were unclear o
 | Date | Source IDs | Change | Evidence / notes |
 |---|---|---|---|
 | 2026-12-05 | S16, S17, S24, S27 | Created five D08 curated knowledge drafts | pytest 9.2.0 and Ragas 0.4.4 cited as explicit baselines; Ragas metric labels preserve docs naming and are separated by evaluation target. BEIR anchors verified against the v4 paper contents. Each Common mistakes bullet is cited. The 30 questions are absent and no coverage claim is made; ArchAI dataset, thresholds, and CI remain needs verification. S27 is cross-listed to D08 with existing D04 links preserved. D08 awaits review; no tests/benchmarks/questions/code generated. |
+
+## Phase 5 — D08 supplement and D01 pilot
+
+| Date | Source IDs | Change | Evidence / notes |
+|---|---|---|---|
+| 2026-12-05 | S08, S09, S17, S24 | Added two D08 supplement drafts | D08-PILOT-06 defines Precision@K, Recall@K, MRR, and nDCG@k with an illustrative worked example and distinguishes these from Ragas Context Precision/Recall. D08-PILOT-07 summarizes Django 5.2 and DRF testing tools; DRF docs remain unpinned. Citations accompany every common-mistake bullet. No tests or benchmark runs. |
+| 2026-12-05 | S01, S02 | Created four D01 curated drafts | Problem framing/stakeholders; elicitation/requirement quality; validation/acceptance; scope/prioritization/change. S01 is cited without reproducing its copyright-protected syllabus; S02's mixed licensing is observed and no third-party figures/text are reused. Catalog links and source access dates updated. |
+| 2026-12-05 | — | Added Arabic/multilingual evaluation gap | Recorded in MISSING_KNOWLEDGE_REPORT.md as an evidence gap only; no sources were proposed or added. |

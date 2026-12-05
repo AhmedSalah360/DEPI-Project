@@ -4,7 +4,7 @@
 **Publisher:** Encode OSS / DRF maintainers  
 **Canonical source:** https://www.django-rest-framework.org/  
 **Version/date:** Rolling; home lists 3.16 and 3.15 announcements; project requirement >=3.15, not pinned  
-**Access date:** 2026-12-02  
+**Access date:** 2026-12-05
 **Source type:** Official framework documentation  
 **License/reuse:** Docs-site reuse terms not independently verified; link/cite. Pin version before version-specific use.
 

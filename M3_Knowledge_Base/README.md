@@ -7,7 +7,7 @@ Independent, project-aware knowledge repository being prepared for the ArchAI In
 - Phase 1 inspection: complete; report in 06_Reports.
 - Phase 2 knowledge architecture: complete.
 - External-source collection: 20 workbook sources plus 9 user-approved supplemental sources reviewed; catalog contains 29 records with 29 source notes (26 web-only records and 3 unchanged original files from two records). No files were downloaded for S21–S29.
-- Curated technical knowledge: D04 pilot approved; D02 and D03 pilots accepted as drafts; five D05, five D07, and five D08 Phase 5 pilot drafts created and awaiting review.
+- Curated technical knowledge: D04 pilot approved; D02 and D03 pilots accepted as drafts; D05 and D07 have five drafts each; D08 has five accepted drafts plus two requested supplements; D01 has four Phase 5 drafts. D06 and D09 remain without curated technical documents.
 - Evaluation datasets and ingestion metadata: not prepared.
 
 ## Approved domain plan
@@ -45,4 +45,4 @@ Priorities and topics come from the preparation workbook. Domain READMEs are org
 5. Do not lock embeddings, vector schema, or retrieval behavior while related team decisions remain open.
 6. Keep this repository independent of application code.
 
-Phase 3 source collection and approved supplements P01–P05 (S25–S29) are complete. The D04 pilot is approved; D02 and D03 are accepted as drafts. The D05, D07, and D08 pilots each have five drafts awaiting review. D01, D06, and D09 have no curated technical documents. The proposal disposition and Haystack hold status are documented in 06_Reports.
+Phase 3 source collection and approved supplements P01–P05 (S25–S29) are complete. The D04 pilot is approved; D02 and D03 are accepted as drafts. D05 and D07 each have five drafts; D08's original five are accepted as draft with two supplements; D01 now has four drafts awaiting review. D06 and D09 have no curated technical documents. The proposal disposition and Haystack hold status are documented in 06_Reports.

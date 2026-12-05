@@ -1,6 +1,6 @@
 # Missing Knowledge Report
 
-**As of:** 2026-12-04  
+**As of:** 2026-12-05
 This report identifies source-coverage gaps after collection and quality review. It does not create curated technical guidance.
 
 ## Confirmed priority gaps
@@ -21,8 +21,9 @@ The approved five candidates (P01–P05) are now cataloged as S25–S29 and coll
 
 - **D01 (2 sources):** No additional candidate was recommended during the source review; revisit if the team identifies an uncovered requirements or project-discovery learning objective.
 - **D03 (2 sources):** Confirm ArchAI's PostgreSQL server major and update S06 to the matching manual if needed before version-specific guidance is curated.
-- **D08 (3 sources):** BEIR adds retrieval benchmarking, but it does not replace project-specific labeled tests or end-to-end answer-quality evaluation.
+- **D08 (6 sources):** BEIR adds retrieval benchmarking, but it does not replace project-specific labeled tests or end-to-end answer-quality evaluation. The D08 drafts describe retrieval metrics and framework testing, but Arabic and multilingual retrieval/generation evaluation remains an evidence gap.
+- **D08 (Arabic/multilingual evaluation):** Existing approved benchmark and evaluation references do not establish whether ArchAI's target Arabic varieties, English-Arabic code-switching, scripts/normalization, or generated answers are adequately represented. Define the target language coverage and project evaluation questions/judgments in a later approved step; do not infer coverage from English-centric benchmark results.
 
 ## Boundary
 
-No additional sources beyond the nine explicitly approved S21–S29 supplements have been collected. No curated technical knowledge, embeddings, or RAG implementation has been created. Phase 5 awaits explicit approval.
+No additional sources beyond the nine explicitly approved S21–S29 supplements have been collected. Curated documents now exist only for D01–D08 as recorded in domain indexes; D06 and D09 remain without curated documents. No embeddings or RAG implementation has been created. Arabic/multilingual evaluation is a recorded gap, not a source proposal or a claim of coverage.

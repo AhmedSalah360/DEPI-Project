@@ -4,7 +4,7 @@
 **Publisher:** SEBoK Editorial Board / BKCASE; Stevens Institute of Technology; INCOSE  
 **Canonical source:** https://sebokwiki.org/wiki/SEBoK  
 **Version/date:** Online v2.15 current; official page body/header differ on date (25/30 Nov 2026); v2.14 previous  
-**Access date:** 2026-12-03  
+**Access date:** 2026-12-05
 **Source type:** Living knowledge base / handbook  
 **License/reuse:** SEBoK original CC BY-NC-SA 3.0; third-party items may be excluded/restricted; compilation terms differ (CC BY-NC-ND 3.0). Check item notices.
 

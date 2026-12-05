@@ -4,7 +4,7 @@
 **Publisher:** IREB  
 **Canonical source:** https://www.ireb.org/en/cpre/  
 **Version/date:** Syllabus v3.3.0, 2026-04-01  
-**Access date:** 2026-12-02  
+**Access date:** 2026-12-05
 **Source type:** Official certification syllabus  
 **License/reuse:** Copyright IREB; public PDF, no separate reuse license verified. Link/cite; do not reproduce.
 

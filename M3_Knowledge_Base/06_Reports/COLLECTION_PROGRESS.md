@@ -6,7 +6,7 @@
 | 2 — Knowledge architecture | Complete | PHASE_2_ARCHITECTURE_REPORT.md |
 | 3 — Source collection | Complete; 9 approved supplemental sources collected as web-only notes | SOURCE_COLLECTION_REPORT.md |
 | 4 — Source quality review | Complete; S06/S15 decisions updated and S21–S29 reviewed on the same eight criteria | SOURCE_QUALITY_REPORT.md and 01_Source_Catalog/SOURCE_QUALITY_REVIEW.md |
-| 5 — Curated knowledge (one P0 domain at a time) | D04 pilot approved; D02/D03 accepted as drafts; D05 pilot drafts complete and awaiting review; D07 pilot drafts complete and awaiting review; D08 pilot drafts complete and awaiting review | D02/D03/D05/D07/D08 domain indexes and pilot documents |
+| 5 — Curated knowledge (one P0 domain at a time) | D04 pilot approved; D02/D03 accepted as drafts; D05 and D07 pilots complete as drafts; D08 original pilot accepted as draft plus two requested supplements; D01 pilot complete as four drafts | Domain indexes, pilot documents, and source catalog links |
 | 6–9 | Not started | No later-phase artifacts |
 
 ## Counts after original Phase 4 review and 2026-12-04 supplement
@@ -17,9 +17,17 @@
 - Original source files downloaded: 3 (S07: README + LICENSE; S14: ASVS PDF)
 - Catalog quality status: Approved 3; Approved with limitations 26; Needs review 0; Rejected 0; Unavailable 0
 - Domain indexes: 9 (P0: 7; P1: 2)
-- Curated technical knowledge documents: 30 total (5 D04 pilot documents approved; 5 D02 and 5 D03 pilot documents accepted as drafts; 5 D05, D07, and D08 pilot drafts awaiting review)
-- Evaluation questions copied into repository: 0; the planned set of 30 questions is not present and has no coverage claim
+- Curated technical knowledge documents: 36 total (5 D04 pilot documents approved; 5 D02 and 5 D03 pilot documents accepted as drafts; 5 D05 and 5 D07 drafts; 7 D08 drafts including two supplements; 4 D01 drafts)
+- Evaluation questions copied into repository: 0; the planned set of 30 questions is not present and has no coverage claim. Arabic/multilingual evaluation is recorded as a gap in MISSING_KNOWLEDGE_REPORT.md; no sources were added.
 - Ingestion metadata records: 0
+- Domains without curated documents: D06 and D09. No work on those domains or Phase 6 was started in this update.
+
+## 2026-12-05 — D08 supplement and D01 pilot
+
+- Added D08-PILOT-06 with definitions and a worked example for Precision@K, Recall@K, MRR, and nDCG@k using only existing sources S17 and S24. Added D08-PILOT-07 on Django/DRF testing scopes and test clients using only S08 and S09.
+- Created four D01 drafts using only S01 (IREB) and S02 (SEBoK). The syllabus is link/cite only; SEBoK's mixed item licensing is preserved in each metadata note, and no passages or figures were reproduced.
+- Added Arabic/multilingual evaluation to the missing-knowledge report without adding sources. Updated domain/global indexes and catalog paths. No embeddings, evaluation questions, tests, benchmarks, or application code were created.
+- D08 and D01 are complete within this turn's scope as drafts. D06, D09, and Phase 6 remain unstarted.
 
 ## Follow-up flags
 
