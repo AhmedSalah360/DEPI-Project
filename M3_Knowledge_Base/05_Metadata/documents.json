@@ -164,10 +164,9 @@
       "source_urls": [
         "https://www.sei.cmu.edu/software-architecture/",
         "https://www.sei.cmu.edu/library/file_redirect/1998_005_001_16646.pdf#page=12",
-        "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
+        "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
         "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#architecture-styles-as-constraints",
         "https://learn.microsoft.com/en-us/azure/architecture/patterns/#select-a-pattern",
-        "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
         "https://learn.microsoft.com/en-us/azure/architecture/guide/",
         "https://www.sei.cmu.edu/library/file_redirect/1998_005_001_16646.pdf#page=14"
       ],
@@ -299,8 +298,7 @@
         "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
         "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
         "https://learn.microsoft.com/en-us/azure/architecture/patterns/#select-a-pattern",
-        "https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html",
-        "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html#evolutionary-architecture",
+        "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html#architecture-evolutionary",
         "https://www.sei.cmu.edu/software-architecture/"
       ],
       "publishers": [
@@ -337,8 +335,8 @@
         "S05"
       ],
       "source_urls": [
-        "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html#architecture-governance-at-scale",
-        "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html#evolutionary-architecture",
+        "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html#architecture-governance",
+        "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html#architecture-evolutionary",
         "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#architecture-styles-as-constraints",
         "https://www.sei.cmu.edu/software-architecture/",
         "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/",

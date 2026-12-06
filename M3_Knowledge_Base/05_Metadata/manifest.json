@@ -84,8 +84,8 @@
     },
     {
       "path": "05_Metadata/documents.json",
-      "sha256": "cd5ab3de898bad697c55e973497d1076b9c05238f8f2d03b0d2123cb6e169c73",
-      "bytes": 72233
+      "sha256": "097b473139a58a1db087e3aef2cfc5a7de8baf58a7dd34ef3065ae674be224de",
+      "bytes": 72054
     },
     {
       "path": "05_Metadata/domains.json",
@@ -179,8 +179,8 @@
     },
     {
       "path": "03_Curated_Knowledge/D02_Software_Architecture/D02-PILOT-01_ARCHITECTURE_DRIVERS.md",
-      "sha256": "6d3940c4e5adeebf66f13fa48ca530f177cd321785b2f78f32ef2f1b8ea3885d",
-      "bytes": 5423
+      "sha256": "210080fe957383f9354e1da3880effb1f062d96a7d22a70a3543eda5e00c743b",
+      "bytes": 5427
     },
     {
       "path": "03_Curated_Knowledge/D02_Software_Architecture/D02-PILOT-02_ARCHITECTURE_STYLES.md",
@@ -194,13 +194,13 @@
     },
     {
       "path": "03_Curated_Knowledge/D02_Software_Architecture/D02-PILOT-04_QUALITY_TRADEOFFS.md",
-      "sha256": "59cc1b66337869c79a7cec251e18ac40aba12ef6caa0c4e4ec1820e9a6b3ac9c",
-      "bytes": 5404
+      "sha256": "e1d62ee267db9a154ba19b7d1e4f86a563fc00803c0da5e89fb1fe19f3e2be26",
+      "bytes": 5406
     },
     {
       "path": "03_Curated_Knowledge/D02_Software_Architecture/D02-PILOT-05_DECISIONS_AND_EVOLUTION.md",
-      "sha256": "b8f73639250bed2d10813dc16973f7745b9bcf78795b71db8b933305a35939e1",
-      "bytes": 5344
+      "sha256": "92f9aeae220c234322b4bd8a455d9629b6c08f804cbe37ae3787fc3bfa3f1a86",
+      "bytes": 5299
     },
     {
       "path": "03_Curated_Knowledge/D03_Data_Database_Engineering/D03-PILOT-01_RELATIONAL_MODELING.md",
