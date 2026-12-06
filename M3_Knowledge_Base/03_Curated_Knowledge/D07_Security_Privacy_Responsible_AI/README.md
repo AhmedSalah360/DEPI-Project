@@ -26,4 +26,4 @@ ArchAI’s implementation and policy are not inferred from general guidance. In 
 
 ## Collection status
 
-Phase 5 D07 pilot: complete as draft, awaiting review. Only approved sources S12–S15 were used. No new sources, downloads, embeddings, evaluation questions, or application code were created. D08 remains not started.
+Phase 5 D07 pilot: complete as draft, awaiting review. Only approved sources S12–S15 were used. No new sources, downloads, embeddings, evaluation questions, or application code were created. The D08 pilot and its requested supplement are also complete as drafts.
