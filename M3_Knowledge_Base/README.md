@@ -9,6 +9,7 @@ Independent, project-aware knowledge repository being prepared for the ArchAI In
 - External-source collection: 20 workbook sources plus 9 user-approved supplemental sources reviewed; catalog contains 29 records with 29 source notes (26 web-only records and 3 unchanged original files from two records). No files were downloaded for S21–S29.
 - Curated technical knowledge: D04 pilot approved; D02 and D03 pilots accepted as drafts; D05 and D07 have five drafts each; D08 has five accepted drafts plus two requested supplements; D01 has four Phase 5 drafts. D06 and D09 each have three Phase 5 pilot drafts (P1 priority retained).
 - Phase 6 evaluation and metadata: draft package prepared — 30 original cases retained, 73 added corpus-grounded cases, 10 unverified Arabic translations; metadata manifests and chunk schema are drafts. No evaluation run, embeddings, or model selection.
+- Phases 8–9: final nine-domain coverage and missing-knowledge analysis completed; final handoff is in `00_Project_Context/FINAL_HANDOFF.md`. The repository remains reviewable but is not ready for ingestion until open reviews and team decisions are resolved.
 
 ## Approved domain plan
 

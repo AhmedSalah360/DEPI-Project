@@ -100,7 +100,7 @@
 - Version baselines are pinned in the drafts: pytest 9.2.0 and Ragas 0.4.4. Ragas metric labels preserve the versioned docs' exact names and separate retrieval-focused measures from answer-generation measures for reporting. BEIR section anchors were verified against the paper contents; remaining citations use direct source pages.
 - Each Common mistakes bullet has a citation. The 30 evaluation questions are not in the repository; no question coverage is claimed. ArchAI dataset, thresholds, and CI integration are explicitly marked **needs verification**.
 - Added D08 curated IDs/paths to S16, S17, S24, and S27; cross-listed S27 under D08 while preserving D04 mappings. Updated the D08 index, source notes/catalog, changelog, global README, and progress report.
-- No new sources/downloads, generated evaluation questions, executed benchmarks, embeddings, or application code were created. D08 awaits review; D01, D06, and D09 remain without curated documents and are proposed for later scope review only.
+- No new sources/downloads, generated evaluation questions, executed benchmarks, embeddings, or application code were created. At D08 completion, D01 already had four drafts; D06 and D09 had not yet started. Their later pilot work is recorded in the 2026-12-06 entry below.
 
 
 
@@ -118,3 +118,9 @@
 - Preserved P1 priorities. Updated domain indexes, catalog mappings/access dates, source/document/domain metadata and Phase 6 reports. No sources were added.
 - Updated Q22/Q23/Q30 overlays without changing original fields: Q23 supported; Q22 and Q30 partial with human-review dependencies. Manifest now tracks 42 documents and LF-normalized artifacts.
 - No chunks, embeddings, model choice or application code.
+
+## Phases 8–9 — Coverage analysis and final handoff (2026-12-06)
+
+- Rebuilt the coverage and missing-knowledge reports across all nine domains using the current source catalog, domain plan, and 42-document metadata inventory. The reports list sources and curated drafts per domain, covered/partial/missing topics, and ranked later collection work; no sources or curated docs were added.
+- Created `00_Project_Context/FINAL_HANDOFF.md` with repository navigation, review and maintenance guidance, ingestion prerequisites, and the eight-point Definition of Done summary.
+- The handoff marks the repository reviewable but not ingestion-ready. Team decisions, human review, multilingual evaluation, and project-specific verification remain outstanding. No chunks, embeddings, model selection, or application code were created.

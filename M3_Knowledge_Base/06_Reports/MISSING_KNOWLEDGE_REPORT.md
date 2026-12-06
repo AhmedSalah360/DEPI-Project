@@ -1,42 +1,48 @@
 # Missing Knowledge Report
 
-**As of:** 2026-12-05
-This report identifies source-coverage gaps after collection and quality review. It does not create curated technical guidance.
+**As of:** 2026-12-06
+**Purpose:** Record remaining research, curation, and project-verification gaps after the nine-domain coverage analysis. This report proposes later work; it does not authorize or perform new collection.
 
-## Confirmed priority gaps
+## Domain inventory and principal gaps
 
-### D04 — AI/ML Product Integration & RAG (P0)
+Source IDs and document IDs below are the current mappings in `MASTER_SOURCE_CATALOG.csv` and `05_Metadata/documents.json`. Counts include cross-listed sources. All 42 curated documents remain drafts.
 
-S21–S29 improve the RAG architecture, risk-management, retrieval-evaluation, chunking, embedding, and hybrid-retrieval baseline. Important topics remain thin or lack current, project-neutral evidence:
+| Domain | Priority | Sources (count) | Curated docs (count) | Highest-priority gap |
+|---|---|---|---|---|
+| D01 — Project Discovery & Requirements | P0 | S01, S02 (2) | D01-PILOT-01–04 (4) | Measurable NFR examples and deeper use-case/persona coverage. |
+| D02 — Software Architecture & Design | P0 | S03–S05 (3) | D02-PILOT-01–05 (5) | Neutral ADR/quality-scenario detail and ArchAI capacity evidence. |
+| D03 — Data & Database Engineering | P0 | S06, S07 (2) | D03-PILOT-01–05 (5) | PostgreSQL version/extension state, normalization and relational/document trade-offs. |
+| D04 — AI/ML Product Integration & RAG | P0 | S07, S15, S17, S21–S29 (12) | D04-PILOT-01–05 (5) | Ingestion, extraction, access-aware metadata, end-to-end grounding and operational integration. |
+| D05 — Backend Engineering & API Design | P0 | S08–S10, S13 (4) | D05-PILOT-01–05 (5) | Background jobs, caching, rate/abuse controls, and contract-to-implementation verification. |
+| D06 — Frontend & User Experience | P1 | S10, S11 (2) | D06-PILOT-01–03 (3) | Actual template accessibility, focus/responsive behavior, user flows and assistive-technology review. |
+| D07 — Security, Privacy & Responsible AI | P0 | S11–S15, S23 (6) | D07-PILOT-01–05 (5) | Verified project-file isolation, deletion lifecycle, upload controls and project-specific control assessment. |
+| D08 — Testing, QA & Evaluation | P0 | S16, S17, S24, S27 (4) | D08-PILOT-01–07 (7) | Arabic/multilingual evaluation, thresholds, regression protocol, and CI execution. |
+| D09 — DevOps, Cloud & Operations | P1 | S18–S20 (3) | D09-PILOT-01–03 (3) | Deployment target, observability, backup/recovery, rollback, scaling and costs. |
 
-- Document ingestion, extraction, and handling of mixed-structure files.
-- Chunking methods and evaluation, including metadata preservation and citation/provenance links.
-- Embedding selection and task-specific evaluation, including model/version/license and privacy choices.
-- Hybrid lexical/vector retrieval, fusion, filters, and reranking.
-- Provider-neutral integration and operational considerations for the planned PostgreSQL/pgvector stack.
+Full source titles, current versions, licensing, and limitations are in `../01_Source_Catalog/MASTER_SOURCE_CATALOG.csv` and `SOURCE_QUALITY_REVIEW.md`. Document titles and provenance are in `../05_Metadata/documents.json` and each domain README.
 
-The approved five candidates (P01–P05) are now cataloged as S25–S29 and collected as web-only research notes. Their eight-criteria reviews appear in SOURCE_QUALITY_REVIEW.md. Haystack D04-4 remains held due to an unpinned documentation page version and unverified docs license.
+## Ranked remaining work
 
-## Other comparatively sparse domains
+This ranking puts P0 work before P1, then orders within each priority by current product risk and size of the evidence gap.
 
-- **D01 (2 sources):** No additional candidate was recommended during the source review; revisit if the team identifies an uncovered requirements or project-discovery learning objective.
-- **D03 (2 sources):** Confirm ArchAI's PostgreSQL server major and update S06 to the matching manual if needed before version-specific guidance is curated.
-- **D08 (6 sources):** BEIR adds retrieval benchmarking, but it does not replace project-specific labeled tests or end-to-end answer-quality evaluation. The D08 drafts describe retrieval metrics and framework testing, but Arabic and multilingual retrieval/generation evaluation remains an evidence gap.
-- **D08 (Arabic/multilingual evaluation):** Existing approved benchmark and evaluation references do not establish whether ArchAI's target Arabic varieties, English-Arabic code-switching, scripts/normalization, or generated answers are adequately represented. Define the target language coverage and project evaluation questions/judgments in a later approved step; do not infer coverage from English-centric benchmark results.
+1. **D04 (P0) — RAG ingestion and trustworthy retrieval.** Later propose authoritative sources for mixed-file extraction, provenance/access metadata, citation verification, and provider-neutral integration/evaluation. Resolve the Haystack hold only after page/version/license verification. Do not choose architecture or model as part of source work.
+2. **D07 (P0) — Project data isolation and lifecycle.** Verify implemented file ownership/access controls, retrieval filters, deletion, and upload scanning; collect additional guidance only if this requires new sources.
+3. **D08 (P0) — Evaluation readiness.** Propose Arabic/multilingual evaluation references, and obtain team decisions for labeled judgments, thresholds, regression policy, and CI integration. Keep the Arabic subset marked unverified until reviewed by a fluent human.
+4. **D03 (P0) — Database decisions and fundamentals.** Obtain the exact server major and extension permissions; then assess whether new neutral sources are needed for normalization and relational/document trade-offs.
+5. **D02 (P0) — Architecture reasoning.** Consider a neutral source and examples for ADR fields and measurable quality scenarios; validate assumptions about team capacity and the actual service boundaries.
+6. **D05 (P0) — Backend topics not yet curated.** Consider approved references for background jobs, caching, and API rate/abuse controls; verify all guidance against current shared contracts.
+7. **D01 (P0) — Requirements depth.** Consider sources and examples for measurable non-functional requirements, personas/use cases, and AI-product acceptance criteria if required by the learning outcomes.
+8. **D09 (P1) — Operations path.** After the deployment target is chosen, propose sources for production configuration, observability, backups, recovery, rollback, scaling, and cost management.
+9. **D06 (P1) — Broader UX and accessibility.** Consider official sources for focus visibility, responsive behavior, usability, and assistive-technology testing; inspect ArchAI templates before making conformance claims.
 
-## Boundary
+## Evaluation and decision blockers
 
-No additional sources beyond the nine explicitly approved S21–S29 supplements have been collected. Curated documents now exist in D01–D09. D06 and D09 each have three short drafts; wider domain coverage remains limited. No embeddings or RAG implementation has been created. Arabic/multilingual evaluation is a recorded gap, not a source proposal or a claim of coverage.
+- Sixteen of the original 30 evaluation questions remain flagged for human review. The detailed per-question dependencies are listed in `../04_Evaluation/PHASE_6_EVALUATION_PREPARATION_REPORT.md`.
+- Q22 is partially supported; exact ArchAI UI states, permission behavior, timeout/retry policy, and transitions need product review. Q23 is supported by the D06 pilot drafts. Q30 is partially supported; the team must define mandatory CI checks and branch/approval policy.
+- Q14, Q15, and Q17 depend on D04 trade-off, metadata/access, and abstention decisions. Q18 and Q25 depend on verified project-file isolation. Q11 depends on PostgreSQL/pgvector deployment facts. Q29 depends on a stable evaluation/regression protocol.
+- DEC-01 through DEC-10 remain pending as listed in `../00_Project_Context/PENDING_TEAM_DECISIONS.md`. They include KnowledgePort, extraction handoff, database permissions, shared contracts, embedding/vector dimensions, access ownership, citation behavior, licensing, and MVP coverage.
+- Source collection is not complete for the gaps above. New source proposals require separate approval. Haystack D04-4 remains on hold pending canonical page, version, and documentation-license verification.
 
+## Scope boundary
 
-
-## Phase 6 evaluation gaps (2026-12-05)
-
-Original questions Q02, Q03, Q04, Q06, Q09, Q10, Q11, Q12, Q14, Q15, Q17, Q18, Q22, Q25, Q29, Q30 are marked **needs human review** where their prompt or scoring asks for more than curated support. The report `04_Evaluation/PHASE_6_EVALUATION_PREPARATION_REPORT.md` lists the per-question missing domain and evidence. Q23 is supported by the D06 pilot; Q22 is partially supported pending ArchAI-specific UI-state and retry/permission decisions. Q30 is partially supported by D09 workflow/security drafts; the team must confirm gates and branch policy. Other gaps include D01 performance/example detail; D02 ADR fields; D03 normalization, index/constraint nuance and pgvector project state; D04 chunk trade-offs, metadata and abstention policy; and D07 project-file isolation. No sources were added.
-
-
-## D06/D09 residual gaps (2026-12-06)
-
-- **D06 (P1):** Three drafts cover labels/forms, validation/status and Fetch failures. Project interaction states, keyboard/focus behavior in templates, responsive behavior and assistive-technology verification remain open.
-- **D09 (P1):** Three drafts cover Compose and GitHub Actions basics. Deployment, observability, backup/rollback, and required CI gates remain open for team confirmation.
-- No sources were added.
+Phase 8 added no sources, downloads, or curated knowledge documents. The repository has no generated chunks or embeddings, no selected embedding model, and no application-code changes. Arabic/multilingual evaluation remains a documented gap; the 10 Arabic questions are unverified translations, not evidence of language coverage.
