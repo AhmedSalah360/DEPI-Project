@@ -1,11 +1,11 @@
 # S11 — Web Content Accessibility Guidelines (WCAG) 2.2
 
-**Domains:** D06;D07  
-**Publisher:** World Wide Web Consortium  
-**Canonical source:** https://www.w3.org/TR/WCAG22/  
-**Version/date:** Recommendation 2024-12-12 republished with errata; original 2023-10-05  
-**Access date:** 2026-12-02  
-**Source type:** Web standard / Recommendation  
+**Domains:** D06;D07
+**Publisher:** World Wide Web Consortium
+**Canonical source:** https://www.w3.org/TR/WCAG22/
+**Version/date:** Recommendation 2024-12-12 republished with errata; original 2023-10-05
+**Access date:** 2026-12-06
+**Source type:** Web standard / Recommendation
 **License/reuse:** W3C document copyright/usage rules apply; link and cite criteria; no full-text reuse permission established here.
 
 ## Verification and collection status

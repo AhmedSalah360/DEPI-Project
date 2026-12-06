@@ -26,10 +26,17 @@ The approved five candidates (P01–P05) are now cataloged as S25–S29 and coll
 
 ## Boundary
 
-No additional sources beyond the nine explicitly approved S21–S29 supplements have been collected. Curated documents now exist only for D01–D08 as recorded in domain indexes; D06 and D09 remain without curated documents. No embeddings or RAG implementation has been created. Arabic/multilingual evaluation is a recorded gap, not a source proposal or a claim of coverage.
+No additional sources beyond the nine explicitly approved S21–S29 supplements have been collected. Curated documents now exist in D01–D09. D06 and D09 each have three short drafts; wider domain coverage remains limited. No embeddings or RAG implementation has been created. Arabic/multilingual evaluation is a recorded gap, not a source proposal or a claim of coverage.
 
 
 
 ## Phase 6 evaluation gaps (2026-12-05)
 
-Original questions Q02, Q03, Q04, Q06, Q09, Q10, Q11, Q12, Q14, Q15, Q17, Q18, Q22, Q23, Q25, Q29, Q30 are marked **needs human review** where their prompt or scoring asks for more than curated support. The report `04_Evaluation/PHASE_6_EVALUATION_PREPARATION_REPORT.md` lists the per-question missing domain and evidence. Q22–Q23 require D06 curation from cataloged S10/S11. Q30 requires D09 curation from cataloged CI/Docker references (including S19) and team confirmation of required CI checks. Other gaps include D01 performance/example detail; D02 ADR fields; D03 normalization, index/constraint nuance and pgvector project state; D04 chunk trade-offs, metadata and abstention policy; and D07 project-file isolation. No sources were added.
+Original questions Q02, Q03, Q04, Q06, Q09, Q10, Q11, Q12, Q14, Q15, Q17, Q18, Q22, Q25, Q29, Q30 are marked **needs human review** where their prompt or scoring asks for more than curated support. The report `04_Evaluation/PHASE_6_EVALUATION_PREPARATION_REPORT.md` lists the per-question missing domain and evidence. Q23 is supported by the D06 pilot; Q22 is partially supported pending ArchAI-specific UI-state and retry/permission decisions. Q30 is partially supported by D09 workflow/security drafts; the team must confirm gates and branch policy. Other gaps include D01 performance/example detail; D02 ADR fields; D03 normalization, index/constraint nuance and pgvector project state; D04 chunk trade-offs, metadata and abstention policy; and D07 project-file isolation. No sources were added.
+
+
+## D06/D09 residual gaps (2026-12-06)
+
+- **D06 (P1):** Three drafts cover labels/forms, validation/status and Fetch failures. Project interaction states, keyboard/focus behavior in templates, responsive behavior and assistive-technology verification remain open.
+- **D09 (P1):** Three drafts cover Compose and GitHub Actions basics. Deployment, observability, backup/rollback, and required CI gates remain open for team confirmation.
+- No sources were added.

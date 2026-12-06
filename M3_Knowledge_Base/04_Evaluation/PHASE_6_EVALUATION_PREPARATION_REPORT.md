@@ -10,7 +10,7 @@
 - `arabic_question_subset.json` and `.csv`: 10 Arabic question translations linked to their unchanged English question IDs; each is marked `unverified_translation`. Answer keys remain English.
 - `evaluation_methodology.md`: review, support, translation and execution boundaries.
 
-## Original questions marked needs human review
+## Original questions marked needs human review (16)
 
 - **Q02 — How do functional requirements differ from non-functional requirements? Give one example of each for an AI customer-support product.**
   - Original source proposal (preserved): S01, S02.
@@ -50,10 +50,7 @@
   - Missing evidence: **D07** — Verified ArchAI project-file isolation and deletion/access-lifecycle controls; current guidance is generic.
 - **Q22 — What UI states should a knowledge search or mentor response component handle?**
   - Original source proposal (preserved): S10, S11.
-  - Missing evidence: **D06** — No D06 curated docs. S10 (MDN) and S11 (WCAG 2.2) exist in the catalog; curate UI-state/accessibility guidance before scoring.
-- **Q23 — What does WCAG accessibility guidance imply for form controls and validation messages?**
-  - Original source proposal (preserved): S11.
-  - Missing evidence: **D06** — No D06 curated docs. S11 (WCAG 2.2) exists in the catalog; curate form-label, keyboard, focus and error guidance before scoring.
+  - Missing evidence: **D06** — Partially supported by D06-PILOT-02/03 for HTTP failures, cancellation and accessible status messages. Human review remains required for ArchAI-specific states, permission behavior, timeout/retry policy and transitions.
 - **Q25 — Give two controls that reduce the risk of a learner seeing another learner's uploaded project documents through RAG.**
   - Original source proposal (preserved): S13, S14, S15.
   - Missing evidence: **D07** — Verified project-file isolation controls/tests. Current docs do not confirm implemented RAG enforcement.
@@ -62,15 +59,17 @@
   - Missing evidence: **D08** — A curated regression protocol for stable cases, corpus/config revisions, thresholds and rerun policy.
 - **Q30 — What should a minimal CI pipeline run before accepting a backend change?**
   - Original source proposal (preserved): S08, S16, S19.
-  - Missing evidence: **D09** — No D09 curated docs. S18 (Docker), S19 (GitHub Actions), and S08/S16 are cataloged, but required CI checks need D09 curation/team confirmation.
+  - Missing evidence: **D09** — Partially supported by D09-PILOT-02/03 for workflow triggers, job/step structure, Python dependency-install/test mechanics and security. Human review remains required for ArchAI’s mandatory checks and branch policy.
 
 For these questions, `expected_answer_points` contains only the supported subset (or is empty); the original answer text remains separately preserved and is not treated as verified.
+
+Q23 is no longer in the human-review set: draft D06-PILOT-01/02 support the recorded answer points for labels/instructions, keyboard operation, textual error identification, and safe correction suggestions.
 
 ## Metadata drafts
 
 - `05_Metadata/sources.json`: 29 catalog records.
-- `05_Metadata/documents.json`: 36 existing curated documents.
-- `05_Metadata/domains.json`: all nine workbook domains and current curated-document counts; D06/D09 remain `not_started`.
+- `05_Metadata/documents.json`: 42 curated documents, including six new D06/D09 pilot drafts.
+- `05_Metadata/domains.json`: all nine workbook domains and current curated-document counts; D06 and D09 each have three draft documents; domain priorities remain P1.
 - `05_Metadata/chunks_metadata_schema.json`: proposed future chunk metadata fields, without embedding/model/provider choices.
 - `05_Metadata/manifest.json`: counts and SHA-256 hashes for the package files.
 

@@ -20,9 +20,9 @@
 - Catalog quality status: Approved 3; Approved with limitations 26; Needs review 0; Rejected 0; Unavailable 0
 - Domain indexes: 9 (P0: 7; P1: 2)
 - Curated technical knowledge documents: 36 total (5 D04 pilot documents approved; 5 D02 and 5 D03 pilot documents accepted as drafts; 5 D05 and 5 D07 drafts; 7 D08 drafts including two supplements; 4 D01 drafts)
-- Evaluation dataset: 30 original workbook cases (Q01–Q30) preserved, 73 added draft cases (Q031–Q103) grounded in curated docs, and 10 unverified Arabic translations. Seventeen original cases need human review; see the Phase 6 report. No evaluation was run.
+- Evaluation dataset: 30 original workbook cases (Q01–Q30) preserved, 73 added draft cases (Q031–Q103) grounded in curated docs, and 10 unverified Arabic translations. Sixteen original cases need human review; see the Phase 6 report. No evaluation was run.
 - Ingestion metadata records: 0; source/document/domain metadata and a draft chunk schema exist, but no chunk records or embeddings were created.; source/document/domain metadata and a draft chunk schema exist, but no chunk records or embeddings were created.
-- Domains without curated documents: D06 and D09; both remain unstarted.
+- D06 and D09 have three Phase 5 pilot drafts each; broader coverage remains limited.
 
 ## 2026-12-05 — D08 supplement and D01 pilot
 
@@ -110,3 +110,11 @@
 - Expanded to 103 English draft cases (30 original + 73 additions) grounded only in existing curated docs; added 10 linked Arabic translations marked unverified.
 - Created draft metadata for 29 sources, 36 documents, nine domains, a chunk metadata schema and a manifest. D06/D09 remain unstarted; no additions were made for those domains.
 - No new sources, benchmarks, embeddings, model selection, or application code.
+
+
+## Phase 5 D06/D09 pilot + Phase 6 overlay update (2026-12-06)
+
+- Added three D06 and three D09 drafts, each with the requested metadata header and citations on all Common mistakes bullets. Official WCAG/MDN/Docker/GitHub pages were verified.
+- Preserved P1 priorities. Updated domain indexes, catalog mappings/access dates, source/document/domain metadata and Phase 6 reports. No sources were added.
+- Updated Q22/Q23/Q30 overlays without changing original fields: Q23 supported; Q22 and Q30 partial with human-review dependencies. Manifest now tracks 42 documents and LF-normalized artifacts.
+- No chunks, embeddings, model choice or application code.

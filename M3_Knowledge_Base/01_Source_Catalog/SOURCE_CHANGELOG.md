@@ -81,3 +81,12 @@ Other sources remain web-only notes because full-page reuse terms were unclear o
 | 2026-12-05 | S08, S09, S17, S24 | Added two D08 supplement drafts | D08-PILOT-06 defines Precision@K, Recall@K, MRR, and nDCG@k with an illustrative worked example and distinguishes these from Ragas Context Precision/Recall. D08-PILOT-07 summarizes Django 5.2 and DRF testing tools; DRF docs remain unpinned. Citations accompany every common-mistake bullet. No tests or benchmark runs. |
 | 2026-12-05 | S01, S02 | Created four D01 curated drafts | Problem framing/stakeholders; elicitation/requirement quality; validation/acceptance; scope/prioritization/change. S01 is cited without reproducing its copyright-protected syllabus; S02's mixed licensing is observed and no third-party figures/text are reused. Catalog links and source access dates updated. |
 | 2026-12-05 | — | Added Arabic/multilingual evaluation gap | Recorded in MISSING_KNOWLEDGE_REPORT.md as an evidence gap only; no sources were proposed or added. |
+
+
+## Phase 5 D06/D09 and Phase 6 overlay update — 2026-12-06
+
+| Date | Sources | Change | Notes |
+|---|---|---|---|
+| 2026-12-06 | S10, S11 | Three D06 draft docs | Labels/forms; validation/status; async UI/Fetch. Project-specific state inventory remains needs verification. |
+| 2026-12-06 | S18, S19 | Three D09 draft docs | Compose config/startup; Actions workflow/tests; Actions security/gates. CI policy and deployment remain needs verification. |
+| 2026-12-06 | S10, S11, S18, S19 | Catalog and metadata updated | Access date and curated links recorded; no new sources or downloads. |

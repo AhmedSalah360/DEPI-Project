@@ -1,11 +1,11 @@
 # S10 — MDN Web Docs
 
-**Domains:** D05;D06  
-**Publisher:** Mozilla and MDN contributors  
-**Canonical source:** https://developer.mozilla.org/en-US/docs/Web  
-**Version/date:** Living; accessed 2026-12-02  
-**Access date:** 2026-12-02  
-**Source type:** Web platform reference documentation  
+**Domains:** D05;D06
+**Publisher:** Mozilla and MDN contributors
+**Canonical source:** https://developer.mozilla.org/en-US/docs/Web
+**Version/date:** Living; accessed 2026-12-06
+**Access date:** 2026-12-06
+**Source type:** Web platform reference documentation
 **License/reuse:** Generally CC BY-SA 2.5 or later unless page says otherwise; code samples CC0. Attribute page and note modifications.
 
 ## Verification and collection status

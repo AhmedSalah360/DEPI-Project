@@ -4,7 +4,7 @@
   "created_at": "2026-12-05",
   "source_workbook": "M3_Knowledge_Base_Preparation.xlsx",
   "source_catalog_records": 29,
-  "curated_documents": 36,
+  "curated_documents": 42,
   "original_questions": 30,
   "expanded_additions": 73,
   "english_cases": 103,
@@ -23,7 +23,6 @@
     "Q17",
     "Q18",
     "Q22",
-    "Q23",
     "Q25",
     "Q29",
     "Q30"
@@ -31,7 +30,7 @@
   "embedding_generation": "not_performed",
   "model_selection": "not_performed",
   "application_code": "not_modified",
-  "d06_d09_curation": "not_started",
+  "d06_d09_curation": "3 draft documents each; ArchAI details remain needs verification",
   "artifacts": [
     {
       "path": "04_Evaluation/arabic_question_subset.csv",
@@ -40,63 +39,99 @@
     },
     {
       "path": "04_Evaluation/arabic_question_subset.json",
-      "sha256": "23a69bd9999dd5765af9b6e17fe7f81d7f8ee54c11b2f0301610e4523771964e",
-      "bytes": 11279
+      "sha256": "246a24f2b027d3307a333447300d5cce843319f179dad88190a64ded7fd7ae6c",
+      "bytes": 10992
     },
     {
       "path": "04_Evaluation/evaluation_dataset.csv",
-      "sha256": "d1316c748d54f1e167ca428e7cc286563eedad0bd26c5f92e4c5fb3c801ab710",
-      "bytes": 41611
+      "sha256": "fe26c00b19d56cccc77412d041e7e07b21dacac03d45879187eabda9b56a2889",
+      "bytes": 42718
     },
     {
       "path": "04_Evaluation/evaluation_dataset.json",
-      "sha256": "e9b11b2c46f50d844f66562e7ec7154428d9b80a1e5d0c9d6f48ad083cc06c87",
-      "bytes": 97360
+      "sha256": "6f6a954e62b9c0a2f438cc99f5f41b885e4189b75c23f2a5d43eb385cf61481e",
+      "bytes": 95802
     },
     {
       "path": "04_Evaluation/evaluation_methodology.md",
-      "sha256": "85bb8f7ce5cf3565ba313f363a32222da2cdfa73ad5e2383ad5cc71f95bac048",
-      "bytes": 1605
+      "sha256": "9b6faa5b297099fa1a17f72a19c4beafcfc29e9bec08a08fcd0a9c11e27ddb2e",
+      "bytes": 1587
     },
     {
       "path": "04_Evaluation/initial_30_questions.csv",
-      "sha256": "54eb96d9c879f58572badf8aa81906d8747d742522418aa0eb9c0dbdb6f42d54",
-      "bytes": 19012
+      "sha256": "fdace946aeb76b39af6911949101df0b7a999d7c496c31e23db44ef5e423e96c",
+      "bytes": 13860
     },
     {
       "path": "04_Evaluation/initial_30_questions.json",
-      "sha256": "b5a51a224715a38665cbf012060be55ff10fad275edd9a63e925150820cbce4c",
-      "bytes": 38821
+      "sha256": "0bc8f7abdead619d7028ee4b4cec27ac5e3c2ba81c1941b6fa6d2768d2301028",
+      "bytes": 39142
     },
     {
       "path": "04_Evaluation/PHASE_6_EVALUATION_PREPARATION_REPORT.md",
-      "sha256": "4c20c7066fa35ab021a805b6e51a3951180e479f66deba8935f975123728c3c9",
-      "bytes": 7315
+      "sha256": "8f8d3bd0eff1c40509ad481cdd3ce451be8fd603cc3fcee592564714f4e129b1",
+      "bytes": 7382
     },
     {
       "path": "04_Evaluation/README.md",
-      "sha256": "f18566d78ea8f1b82cfa98e945ca63942d8774ebb156dc5d813b09f66ac609b4",
-      "bytes": 820
+      "sha256": "b409ebb70c63df8929e2db6851dac119b0f36b199499ea51733e73a19d3f97b1",
+      "bytes": 812
     },
     {
       "path": "05_Metadata/chunks_metadata_schema.json",
-      "sha256": "335938308b78d5f38a69278ffbb491ff357ce2a7f3fc0766f1d06c880228e4fe",
-      "bytes": 3236
+      "sha256": "aa03ffcfe82d22bace295fb35d8f6a4a3802cd375d9019728304ecdbf18ddc89",
+      "bytes": 3108
     },
     {
       "path": "05_Metadata/documents.json",
-      "sha256": "627dfff4b1ce2fd9a2a457822ba7605a6832b827d8f12236160d3921950d7eee",
-      "bytes": 52140
+      "sha256": "ff2caa0606d181f25fb97789ce9bfe18b1d4307d04b4c6fd406d7f4be88c7e4f",
+      "bytes": 58631
     },
     {
       "path": "05_Metadata/domains.json",
-      "sha256": "c0fe522fe908b93445393998f4d54019195a4a607eeccb378264e97bbbc9ad02",
-      "bytes": 9051
+      "sha256": "2c0c59746e7b7631fd0cfde60257c78869918316f561e4e3caffc095b1c4b100",
+      "bytes": 8785
     },
     {
       "path": "05_Metadata/sources.json",
-      "sha256": "7a376be704b93fc19049d94df80f5454e5e94a548716fd30e9a20bbe0a755bcb",
-      "bytes": 28519
+      "sha256": "afbbac71c33fe08c1b80fd48bb4ca7de1ea97e70e9e6ffcb24a1cb1ed2194fa5",
+      "bytes": 27943
+    },
+    {
+      "path": "03_Curated_Knowledge/D06_Frontend_UX/D06-PILOT-01_ACCESSIBLE_FORMS_AND_LABELS.md",
+      "sha256": "d44f1e7f73a575943b8139e665f2008580a1de21771d71fb3ff5b03bc48c2032",
+      "bytes": 2520
+    },
+    {
+      "path": "03_Curated_Knowledge/D06_Frontend_UX/D06-PILOT-02_VALIDATION_ERRORS_AND_STATUS_MESSAGES.md",
+      "sha256": "104732d209ba867a3393ff1108c01e27b87df8f923bdb7007111f1d5945dd064",
+      "bytes": 3032
+    },
+    {
+      "path": "03_Curated_Knowledge/D06_Frontend_UX/D06-PILOT-03_ASYNC_UI_STATES_AND_FETCH_FAILURES.md",
+      "sha256": "a32183dd7119d9358cf1806335e8e28d946a32f9b34d28c916cf9d86e251de05",
+      "bytes": 3124
+    },
+    {
+      "path": "03_Curated_Knowledge/D09_DevOps_Cloud_Operations/D09-PILOT-01_COMPOSE_LOCAL_SERVICES_AND_CONFIG.md",
+      "sha256": "521e223b310b0c141bf3f0d56e42e4aab9aebfbb8295e9de8eeabdbccefcbe75",
+      "bytes": 2695
+    },
+    {
+      "path": "03_Curated_Knowledge/D09_DevOps_Cloud_Operations/D09-PILOT-02_GITHUB_ACTIONS_WORKFLOW_AND_TEST_JOBS.md",
+      "sha256": "72970bcf6efe72cfed563b4cf5217150563e8eceb5bc8be8fe709a41704c6842",
+      "bytes": 2630
+    },
+    {
+      "path": "03_Curated_Knowledge/D09_DevOps_Cloud_Operations/D09-PILOT-03_GITHUB_ACTIONS_SECURITY_AND_GATES.md",
+      "sha256": "e925e98b8d42b757d49dd8769836ba0f23921fa99cd8c89fa97c248bb20a8f5f",
+      "bytes": 2957
+    },
+    {
+      "path": ".gitattributes",
+      "sha256": "a17d7a973fbb2c016a1e59bf3498cab26a6d6e6df8f3c853dee44a542952d110",
+      "bytes": 93
     }
-  ]
+  ],
+  "updated_at": "2026-12-06"
 }

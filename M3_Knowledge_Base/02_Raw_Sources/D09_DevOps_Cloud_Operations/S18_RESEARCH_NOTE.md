@@ -1,11 +1,11 @@
 # S18 — Docker documentation
 
-**Domains:** D09  
-**Publisher:** Docker, Inc. / Moby project for Engine  
-**Canonical source:** https://docs.docker.com/  
-**Version/date:** Living; accessed 2026-12-02  
-**Access date:** 2026-12-02  
-**Source type:** Container platform documentation  
+**Domains:** D09
+**Publisher:** Docker, Inc. / Moby project for Engine
+**Canonical source:** https://docs.docker.com/
+**Version/date:** Living; accessed 2026-12-06
+**Access date:** 2026-12-06
+**Source type:** Container platform documentation
 **License/reuse:** Engine code is Apache-2.0; Docker Desktop has subscription terms; no blanket documentation-site license verified.
 
 ## Verification and collection status

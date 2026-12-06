@@ -185,8 +185,8 @@
         "W3C WCAG 2.2"
       ],
       "scope": "Core + optional",
-      "curated_document_count": 0,
-      "curation_status": "not_started"
+      "curated_document_count": 3,
+      "curation_status": "draft_documents_exist"
     },
     {
       "domain_id": "D07",
@@ -279,8 +279,8 @@
         "Kubernetes docs (advanced/reference)"
       ],
       "scope": "Core + advanced",
-      "curated_document_count": 0,
-      "curation_status": "not_started"
+      "curated_document_count": 3,
+      "curation_status": "draft_documents_exist"
     }
   ]
 }

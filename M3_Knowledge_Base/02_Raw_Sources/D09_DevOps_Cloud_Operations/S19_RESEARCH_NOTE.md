@@ -1,11 +1,11 @@
 # S19 — GitHub Actions documentation
 
-**Domains:** D09  
-**Publisher:** GitHub, Inc.  
-**Canonical source:** https://docs.github.com/en/actions  
-**Version/date:** Living; accessed 2026-12-02  
-**Access date:** 2026-12-02  
-**Source type:** Vendor CI/CD documentation  
+**Domains:** D09
+**Publisher:** GitHub, Inc.
+**Canonical source:** https://docs.github.com/en/actions
+**Version/date:** Living; accessed 2026-12-06
+**Access date:** 2026-12-06
+**Source type:** Vendor CI/CD documentation
 **License/reuse:** GitHub Docs site terms apply; no blanket open-content license verified. Link/cite only.
 
 ## Verification and collection status

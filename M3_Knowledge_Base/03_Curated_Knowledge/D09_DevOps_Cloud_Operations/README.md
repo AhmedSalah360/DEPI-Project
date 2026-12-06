@@ -2,7 +2,7 @@
 
 **Priority:** P1 (preserved from the workbook)  
 **Scope:** Core + optional  
-**Status:** Domain index only; no curated technical knowledge has been written.
+**Status:** Three Phase 5 pilot documents exist as drafts; source-grounded, not yet approved for production use.
 
 ## Workbook topics
 
@@ -16,14 +16,10 @@ Proposal Stage 9; deployment and monitoring are in full product scope.
 
 MVP should focus on reproducible Docker/CI and one deployment path.
 
-## Planned organization
+## Pilot documents
 
-- Concepts and terminology
-- Practical engineering techniques and examples
-- Decisions, trade-offs, common mistakes, and risks
-- ArchAI-specific implications
-- Knowledge gaps and reviewed source references
+- [D09-PILOT-01 — Compose local services and configuration](D09-PILOT-01_COMPOSE_LOCAL_SERVICES_AND_CONFIG.md) (S18)
+- [D09-PILOT-02 — GitHub Actions workflow and test jobs](D09-PILOT-02_GITHUB_ACTIONS_WORKFLOW_AND_TEST_JOBS.md) (S19)
+- [D09-PILOT-03 — GitHub Actions security and gates](D09-PILOT-03_GITHUB_ACTIONS_SECURITY_AND_GATES.md) (S19)
 
-This README preserves the approved workbook taxonomy only. Future claims must trace to reviewed sources or clearly labeled project evidence.
-
-**Collection status:** Not started.
+These drafts link to official vendor documentation. ArchAI deployment choices and CI acceptance gates remain **needs verification**.

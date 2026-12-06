@@ -761,9 +761,17 @@
       "question_id": "Q22",
       "domain_id": "D06",
       "question": "What UI states should a knowledge search or mentor response component handle?",
-      "expected_answer_points": [],
-      "expected_source_ids": [],
-      "expected_document_ids": [],
+      "expected_answer_points": [
+        "Fetch HTTP responses must be checked through Response.ok/status because an HTTP error can still fulfill the promise; a request can also be aborted. Non-focus-changing status updates should be exposed as accessible status messages. The exact ArchAI UI-state list and transitions remain for human review."
+      ],
+      "expected_source_ids": [
+        "S10",
+        "S11"
+      ],
+      "expected_document_ids": [
+        "D06-PILOT-02",
+        "D06-PILOT-03"
+      ],
       "difficulty": "Easy",
       "question_type": "Scenario",
       "language": "en",
@@ -774,23 +782,34 @@
         "S10",
         "S11"
       ],
-      "answer_support_status": "needs human review",
+      "answer_support_status": "partially_supported_needs_human_review",
       "review_status": "draft",
       "missing_evidence": [
         {
           "domain_id": "D06",
-          "missing": "No D06 curated docs. S10 (MDN) and S11 (WCAG 2.2) exist in the catalog; curate UI-state/accessibility guidance before scoring."
+          "missing": "Drafts ground HTTP-error/cancellation distinctions and accessible status messages. Product review is still needed for the exact ArchAI states, permission semantics, timeout/retry policy and transitions; sources do not prescribe this product-specific list."
         }
       ],
-      "evidence_document_ids": []
+      "evidence_document_ids": [
+        "D06-PILOT-02",
+        "D06-PILOT-03"
+      ]
     },
     {
       "question_id": "Q23",
       "domain_id": "D06",
       "question": "What does WCAG accessibility guidance imply for form controls and validation messages?",
-      "expected_answer_points": [],
-      "expected_source_ids": [],
-      "expected_document_ids": [],
+      "expected_answer_points": [
+        "Associate a meaningful label with each control (for example, match label for to control id); provide labels/instructions for input; ensure keyboard operability; identify input errors in text and provide a correction suggestion when known and safe."
+      ],
+      "expected_source_ids": [
+        "S10",
+        "S11"
+      ],
+      "expected_document_ids": [
+        "D06-PILOT-01",
+        "D06-PILOT-02"
+      ],
       "difficulty": "Medium",
       "question_type": "Concept",
       "language": "en",
@@ -800,15 +819,13 @@
       "original_expected_source_ids": [
         "S11"
       ],
-      "answer_support_status": "needs human review",
+      "answer_support_status": "supported_by_curated_docs",
       "review_status": "draft",
-      "missing_evidence": [
-        {
-          "domain_id": "D06",
-          "missing": "No D06 curated docs. S11 (WCAG 2.2) exists in the catalog; curate form-label, keyboard, focus and error guidance before scoring."
-        }
-      ],
-      "evidence_document_ids": []
+      "missing_evidence": [],
+      "evidence_document_ids": [
+        "D06-PILOT-01",
+        "D06-PILOT-02"
+      ]
     },
     {
       "question_id": "Q24",
@@ -1021,9 +1038,16 @@
       "question_id": "Q30",
       "domain_id": "D09",
       "question": "What should a minimal CI pipeline run before accepting a backend change?",
-      "expected_answer_points": [],
-      "expected_source_ids": [],
-      "expected_document_ids": [],
+      "expected_answer_points": [
+        "A GitHub Actions workflow can trigger on repository events and contain jobs with ordered steps; a Python CI example configures Python, installs dependencies and runs tests. This supports a general build/test workflow shape, not ArchAI’s exact acceptance gates."
+      ],
+      "expected_source_ids": [
+        "S19"
+      ],
+      "expected_document_ids": [
+        "D09-PILOT-02",
+        "D09-PILOT-03"
+      ],
       "difficulty": "Medium",
       "question_type": "Operations",
       "language": "en",
@@ -1035,15 +1059,18 @@
         "S16",
         "S19"
       ],
-      "answer_support_status": "needs human review",
+      "answer_support_status": "partially_supported_needs_human_review",
       "review_status": "draft",
       "missing_evidence": [
         {
           "domain_id": "D09",
-          "missing": "No D09 curated docs. S18 (Docker), S19 (GitHub Actions), and S08/S16 are cataloged, but required CI checks need D09 curation/team confirmation."
+          "missing": "Drafts document Compose and GitHub Actions mechanics. Team confirmation is still required for ArchAI mandatory gates: pinned dependencies, lint/format, Django checks, tests, migration checks, optional security/dependency scans/build, and branch/approval policy."
         }
       ],
-      "evidence_document_ids": []
+      "evidence_document_ids": [
+        "D09-PILOT-02",
+        "D09-PILOT-03"
+      ]
     },
     {
       "question_id": "Q031",
