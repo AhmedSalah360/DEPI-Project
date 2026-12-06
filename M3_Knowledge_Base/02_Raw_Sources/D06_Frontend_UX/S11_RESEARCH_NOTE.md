@@ -18,8 +18,8 @@ Canonical W3C recommendation accessible. Cite exact normative success criterion;
 
 - [Latest WCAG 2.2](https://www.w3.org/TR/WCAG22/)
 - [Fixed 2024 version](https://www.w3.org/TR/2024/REC-WCAG22-20241212/)
-- [Principles](https://www.w3.org/TR/WCAG22/#principles)
-- [Guidelines/criteria](https://www.w3.org/TR/WCAG22/#guidelines)
+- [Principles](https://www.w3.org/TR/WCAG22/)
+- [Guidelines/criteria](https://www.w3.org/TR/WCAG22/)
 - [Citation guidance](https://www.w3.org/WAI/WCAG22/Understanding/refer-to-wcag)
 
 ## Quality rubric disposition

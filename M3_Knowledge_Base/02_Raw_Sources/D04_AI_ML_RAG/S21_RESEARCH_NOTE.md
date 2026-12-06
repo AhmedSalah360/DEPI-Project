@@ -15,7 +15,7 @@ Verified the canonical arXiv record, version history, peer-review venue note, an
 ## Relevant sections and exact links
 
 - [Versioned HTML paper](https://arxiv.org/html/2407.13193v4)
-- [§3 Retriever](https://arxiv.org/html/2407.13193v4#S3), including [§3.1.1 Chunking Corpus](https://arxiv.org/html/2407.13193v4#S3.SS1), [§3.1.2 Encoding Chunks](https://arxiv.org/html/2407.13193v4#S3.SS2), [§3.1.3 Building the Index](https://arxiv.org/html/2407.13193v4#S3.SS3), and [§3.2 Querying the Retriever](https://arxiv.org/html/2407.13193v4#S3.SS2)
+- [§3 Retriever](https://arxiv.org/html/2407.13193v4#S3), including [§3.1.1 Chunking Corpus](https://arxiv.org/html/2407.13193v4#S3.SS1), [§3.1.2 Encoding Chunks](https://arxiv.org/html/2407.13193v4#S3.SS1.SSS2), [§3.1.3 Building the Index](https://arxiv.org/html/2407.13193v4#S3.SS1.SSS3), and [§3.2 Querying the Retriever](https://arxiv.org/html/2407.13193v4#S3.SS2)
 - [§4 Retrieval Fusions](https://arxiv.org/html/2407.13193v4#S4), including [§4.6 Hybrid Retrieval Fusion](https://arxiv.org/html/2407.13193v4#S4.SS6)
 - [§7 RAG Evaluation and Benchmark](https://arxiv.org/html/2407.13193v4#S7)
 - [§10.1 Security and Privacy Considerations for RAG](https://arxiv.org/html/2407.13193v4#S10.SS1)
