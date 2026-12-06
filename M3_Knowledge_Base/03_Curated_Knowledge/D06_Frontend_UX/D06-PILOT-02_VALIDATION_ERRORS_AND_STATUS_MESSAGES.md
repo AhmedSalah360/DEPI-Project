@@ -2,6 +2,9 @@
 doc_id: D06-PILOT-02
 domain: D06
 source_ids: [S10, S11]
+source_urls:
+  - https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/label
+  - https://www.w3.org/TR/WCAG22/
 source_versions:
   S10: MDN Web Docs living documentation; page-level revision not pinned
   S11: WCAG 2.2 W3C Recommendation (2024-12-12; republished with errata)

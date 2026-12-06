@@ -41,7 +41,7 @@
       "question_id": "Q05-AR",
       "original_question_id": "Q05",
       "domain_id": "D02",
-      "question": "اذكر علي الأقل أربع سمات جودة ينبغي أن تؤثر في اختيار المعمارية، واشرح لماذا قد تتعارض.",
+      "question": "اذكر على الأقل أربع سمات جودة ينبغي أن تؤثر في اختيار المعمارية، واشرح لماذا قد تتعارض.",
       "expected_answer_points": [
         "Relevant attributes include security, reliability, performance efficiency, cost, modifiability, availability and maintainability; qualities can conflict."
       ],

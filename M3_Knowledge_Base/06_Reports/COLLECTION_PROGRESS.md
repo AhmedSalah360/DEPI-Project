@@ -108,7 +108,7 @@
 
 - Preserved Q01–Q30 IDs, original wording and original answer/source proposals. Reviewed answer points use only current curated support; 17 unsupported or partly supported originals are marked `needs human review` with a missing domain/evidence note.
 - Expanded to 103 English draft cases (30 original + 73 additions) grounded only in existing curated docs; added 10 linked Arabic translations marked unverified.
-- Created draft metadata for 29 sources, 36 documents, nine domains, a chunk metadata schema and a manifest. D06/D09 remain unstarted; no additions were made for those domains.
+- Created draft metadata for 29 sources and 36 documents at initial Phase 6 preparation; the current metadata has 42 documents after six D06/D09 drafts were added. D06/D09 status is recorded in the 2026-12-06 addendum below.
 - No new sources, benchmarks, embeddings, model selection, or application code.
 
 

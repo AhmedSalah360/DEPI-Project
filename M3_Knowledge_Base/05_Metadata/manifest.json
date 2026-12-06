@@ -34,18 +34,18 @@
   "artifacts": [
     {
       "path": "04_Evaluation/arabic_question_subset.csv",
-      "sha256": "3617710a08013e55bd13c87e98bf23c43b53d267f5b1062d7df8ef07dea3ad9a",
-      "bytes": 5570
+      "sha256": "bf53aa77ebd0c4fff27a26c28d40eeca6899485bc87656561175e8830ecb1f57",
+      "bytes": 5588
     },
     {
       "path": "04_Evaluation/arabic_question_subset.json",
-      "sha256": "246a24f2b027d3307a333447300d5cce843319f179dad88190a64ded7fd7ae6c",
-      "bytes": 10992
+      "sha256": "5e3eb809f99e6a05e9ef2c24c26b3b2b202ad927838581dc5ece1e048ad42b76",
+      "bytes": 11010
     },
     {
       "path": "04_Evaluation/evaluation_dataset.csv",
-      "sha256": "fe26c00b19d56cccc77412d041e7e07b21dacac03d45879187eabda9b56a2889",
-      "bytes": 42718
+      "sha256": "f3d51feef2a448a671d73335931b1e95a13b6fbcaae55d94b00608629b5d0f5f",
+      "bytes": 42700
     },
     {
       "path": "04_Evaluation/evaluation_dataset.json",
@@ -59,8 +59,8 @@
     },
     {
       "path": "04_Evaluation/initial_30_questions.csv",
-      "sha256": "fdace946aeb76b39af6911949101df0b7a999d7c496c31e23db44ef5e423e96c",
-      "bytes": 13860
+      "sha256": "b82fe04e4f416372bb9579f2c5893f999318d2ce4410a9a0a707c7f5dbe0a5f5",
+      "bytes": 20104
     },
     {
       "path": "04_Evaluation/initial_30_questions.json",
@@ -104,8 +104,8 @@
     },
     {
       "path": "03_Curated_Knowledge/D06_Frontend_UX/D06-PILOT-02_VALIDATION_ERRORS_AND_STATUS_MESSAGES.md",
-      "sha256": "104732d209ba867a3393ff1108c01e27b87df8f923bdb7007111f1d5945dd064",
-      "bytes": 3032
+      "sha256": "cc21855f5e00ac52583518e487b4bde9bceb96bd27b2f49b60f9234292f306d0",
+      "bytes": 3158
     },
     {
       "path": "03_Curated_Knowledge/D06_Frontend_UX/D06-PILOT-03_ASYNC_UI_STATES_AND_FETCH_FAILURES.md",
