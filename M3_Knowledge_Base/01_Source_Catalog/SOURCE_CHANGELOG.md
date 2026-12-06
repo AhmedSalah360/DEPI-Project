@@ -90,3 +90,8 @@ Other sources remain web-only notes because full-page reuse terms were unclear o
 | 2026-12-06 | S10, S11 | Three D06 draft docs | Labels/forms; validation/status; async UI/Fetch. Project-specific state inventory remains needs verification. |
 | 2026-12-06 | S18, S19 | Three D09 draft docs | Compose config/startup; Actions workflow/tests; Actions security/gates. CI policy and deployment remain needs verification. |
 | 2026-12-06 | S10, S11, S18, S19 | Catalog and metadata updated | Access date and curated links recorded; no new sources or downloads. |
+
+
+## D08 cross-list correction — 2026-12-07
+
+S08 (Django) and S09 (Django REST Framework) are now cross-listed under D08 because D08-PILOT-07 uses both official testing guides. Their D05 mappings and curated-document mappings are preserved; no new sources were added.

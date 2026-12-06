@@ -85,7 +85,7 @@
 
 ### D08 — Testing, QA & Evaluation (P0)
 
-**Sources (4):** S16 pytest; S17 Ragas; S24 BEIR; S27 MTEB.
+**Sources (6):** S08 Django; S09 Django REST Framework; S16 pytest; S17 Ragas; S24 BEIR; S27 MTEB.
 
 **Curated documents (7):** D08-PILOT-01 pytest fixtures/parametrization; D08-PILOT-02 Ragas metrics; D08-PILOT-03 BEIR; D08-PILOT-04 MTEB; D08-PILOT-05 evaluation layers/open decisions; D08-PILOT-06 retrieval metrics/example; D08-PILOT-07 Django/DRF testing layers.
 

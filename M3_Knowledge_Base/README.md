@@ -46,4 +46,4 @@ Priorities and topics come from the preparation workbook. Domain READMEs are org
 5. Do not lock embeddings, vector schema, or retrieval behavior while related team decisions remain open.
 6. Keep this repository independent of application code.
 
-Phase 3 source collection and approved supplements P01–P05 (S25–S29) are complete. The D04 pilot is approved; D02 and D03 are accepted as drafts. D05 and D07 each have five drafts; D08's original five are accepted as draft with two supplements; D01 now has four drafts awaiting review. D06 and D09 have no curated technical documents. The proposal disposition and Haystack hold status are documented in 06_Reports.
+Phase 3 source collection and approved supplements P01–P05 (S25–S29) are complete. The D04 pilot is approved; D02 and D03 are accepted as drafts. D05 and D07 each have five drafts; D08's original five are accepted as draft with two supplements; D01 has four drafts; D06 and D09 each have three drafts. The proposal disposition and Haystack hold status are documented in 06_Reports.

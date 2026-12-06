@@ -16,7 +16,7 @@ Source IDs and document IDs below are the current mappings in `MASTER_SOURCE_CAT
 | D05 — Backend Engineering & API Design | P0 | S08–S10, S13 (4) | D05-PILOT-01–05 (5) | Background jobs, caching, rate/abuse controls, and contract-to-implementation verification. |
 | D06 — Frontend & User Experience | P1 | S10, S11 (2) | D06-PILOT-01–03 (3) | Actual template accessibility, focus/responsive behavior, user flows and assistive-technology review. |
 | D07 — Security, Privacy & Responsible AI | P0 | S11–S15, S23 (6) | D07-PILOT-01–05 (5) | Verified project-file isolation, deletion lifecycle, upload controls and project-specific control assessment. |
-| D08 — Testing, QA & Evaluation | P0 | S16, S17, S24, S27 (4) | D08-PILOT-01–07 (7) | Arabic/multilingual evaluation, thresholds, regression protocol, and CI execution. |
+| D08 — Testing, QA & Evaluation | P0 | S08, S09, S16, S17, S24, S27 (6) | D08-PILOT-01–07 (7) | Arabic/multilingual evaluation, thresholds, regression protocol, and CI execution. |
 | D09 — DevOps, Cloud & Operations | P1 | S18–S20 (3) | D09-PILOT-01–03 (3) | Deployment target, observability, backup/recovery, rollback, scaling and costs. |
 
 Full source titles, current versions, licensing, and limitations are in `../01_Source_Catalog/MASTER_SOURCE_CATALOG.csv` and `SOURCE_QUALITY_REVIEW.md`. Document titles and provenance are in `../05_Metadata/documents.json` and each domain README.

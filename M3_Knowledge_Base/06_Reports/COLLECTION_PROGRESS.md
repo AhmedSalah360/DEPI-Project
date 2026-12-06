@@ -6,12 +6,13 @@
 | 2 — Knowledge architecture | Complete | PHASE_2_ARCHITECTURE_REPORT.md |
 | 3 — Source collection | Complete; 9 approved supplemental sources collected as web-only notes | SOURCE_COLLECTION_REPORT.md |
 | 4 — Source quality review | Complete; S06/S15 decisions updated and S21–S29 reviewed on the same eight criteria | SOURCE_QUALITY_REPORT.md and 01_Source_Catalog/SOURCE_QUALITY_REVIEW.md |
-| 5 — Curated knowledge (one P0 domain at a time) | D04 pilot approved; D02/D03 accepted as drafts; D05 and D07 pilots complete as drafts; D08 original pilot accepted as draft plus two requested supplements; D01 pilot complete as four drafts | Domain indexes, pilot documents, and source catalog links |
+| 5 — Curated knowledge (one P0 domain at a time) | D04 pilot approved; D01–D09 have 42 curated drafts, including three each for D06 and D09 | Domain indexes, pilot documents, and source catalog links |
 | 6 — Evaluation preparation | Complete as draft; 30 original cases preserved, 73 additions, 10 Arabic translations marked unverified | 04_Evaluation/PHASE_6_EVALUATION_PREPARATION_REPORT.md |
 | 7 — Metadata preparation | Complete as draft; source, document, domain, chunk schema and manifest files created | 05_Metadata/*.json |
-| 8–9 | Not started | No later-phase work in this update |
+| 8 — Coverage analysis | Complete as draft | KNOWLEDGE_COVERAGE_REPORT.md; MISSING_KNOWLEDGE_REPORT.md |
+| 9 — Final handoff | Complete as draft | 00_Project_Context/FINAL_HANDOFF.md |
 
-## Counts after original Phase 4 review and 2026-12-04 supplement
+## Current counts (2026-12-07)
 
 - Original workbook sources reviewed: 20
 - Supplemental approved sources reviewed and collected: 9 (S21–S29)
@@ -21,7 +22,7 @@
 - Domain indexes: 9 (P0: 7; P1: 2)
 - Curated technical knowledge documents: 42 total (D01: 4; D02: 5; D03: 5; D04: 5; D05: 5; D06: 3; D07: 5; D08: 7; D09: 3; all maintained as drafts)
 - Evaluation dataset: 30 original workbook cases (Q01–Q30) preserved, 73 added draft cases (Q031–Q103) grounded in curated docs, and 10 unverified Arabic translations. Sixteen original cases need human review; see the Phase 6 report. No evaluation was run.
-- Ingestion metadata records: 0; source/document/domain metadata and a draft chunk schema exist, but no chunk records or embeddings were created.; source/document/domain metadata and a draft chunk schema exist, but no chunk records or embeddings were created.
+- Ingestion metadata records: 0; source/document/domain metadata and a draft chunk schema exist, but no chunk records or embeddings were created.
 - D06 and D09 have three Phase 5 pilot drafts each; broader coverage remains limited.
 
 ## 2026-12-05 — D08 supplement and D01 pilot
@@ -106,7 +107,7 @@
 
 ## Phase 6 — Evaluation and metadata preparation (2026-12-05)
 
-- Preserved Q01–Q30 IDs, original wording and original answer/source proposals. Reviewed answer points use only current curated support; 17 unsupported or partly supported originals are marked `needs human review` with a missing domain/evidence note.
+- Preserved Q01–Q30 IDs, original wording and original answer/source proposals. Reviewed answer points use only current curated support; 16 unsupported or partly supported originals are marked `needs human review` with a missing domain/evidence note.
 - Expanded to 103 English draft cases (30 original + 73 additions) grounded only in existing curated docs; added 10 linked Arabic translations marked unverified.
 - Created draft metadata for 29 sources and 36 documents at initial Phase 6 preparation; the current metadata has 42 documents after six D06/D09 drafts were added. D06/D09 status is recorded in the 2026-12-06 addendum below.
 - No new sources, benchmarks, embeddings, model selection, or application code.

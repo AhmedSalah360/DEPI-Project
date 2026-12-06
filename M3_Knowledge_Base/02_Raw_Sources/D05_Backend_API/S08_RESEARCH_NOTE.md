@@ -1,11 +1,11 @@
 # S08 — Django documentation
 
-**Domains:** D05  
-**Publisher:** Django Software Foundation  
-**Canonical source:** https://docs.djangoproject.com/en/5.2/  
-**Version/date:** Versioned 5.2 docs; matches project >=5.2,<5.3  
+**Domains:** D05; D08
+**Publisher:** Django Software Foundation
+**Canonical source:** https://docs.djangoproject.com/en/5.2/
+**Version/date:** Versioned 5.2 docs; matches project >=5.2,<5.3
 **Access date:** 2026-12-05
-**Source type:** Official framework documentation  
+**Source type:** Official framework documentation
 **License/reuse:** Django is BSD-licensed; docs-content reuse terms not separately verified. Link/cite, do not copy.
 
 ## Verification and collection status

@@ -28,4 +28,4 @@ ArchAI's scoring thresholds, metric subset, and CI integration remain unconfirme
 
 ## Collection status
 
-Phase 5 D08: original pilot accepted as draft; requested two-document supplement is complete as draft. No tests, benchmark runs, embeddings, or application code were created. D01 received a separate four-document pilot. D06 and D09 still have no curated technical documents.
+Phase 5 D08: original pilot accepted as draft; requested two-document supplement is complete as draft. No tests, benchmark runs, embeddings, or application code were created. D01 has four drafts, and D06 and D09 each have three drafts.
