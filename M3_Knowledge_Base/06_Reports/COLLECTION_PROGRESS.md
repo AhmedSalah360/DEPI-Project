@@ -19,7 +19,7 @@
 - Original source files downloaded: 3 (S07: README + LICENSE; S14: ASVS PDF)
 - Catalog quality status: Approved 3; Approved with limitations 26; Needs review 0; Rejected 0; Unavailable 0
 - Domain indexes: 9 (P0: 7; P1: 2)
-- Curated technical knowledge documents: 36 total (5 D04 pilot documents approved; 5 D02 and 5 D03 pilot documents accepted as drafts; 5 D05 and 5 D07 drafts; 7 D08 drafts including two supplements; 4 D01 drafts)
+- Curated technical knowledge documents: 42 total (D01: 4; D02: 5; D03: 5; D04: 5; D05: 5; D06: 3; D07: 5; D08: 7; D09: 3; all maintained as drafts)
 - Evaluation dataset: 30 original workbook cases (Q01–Q30) preserved, 73 added draft cases (Q031–Q103) grounded in curated docs, and 10 unverified Arabic translations. Sixteen original cases need human review; see the Phase 6 report. No evaluation was run.
 - Ingestion metadata records: 0; source/document/domain metadata and a draft chunk schema exist, but no chunk records or embeddings were created.; source/document/domain metadata and a draft chunk schema exist, but no chunk records or embeddings were created.
 - D06 and D09 have three Phase 5 pilot drafts each; broader coverage remains limited.

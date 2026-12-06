@@ -18,8 +18,10 @@
         "S02"
       ],
       "source_urls": [
-        "https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf",
-        "https://sebokwiki.org/wiki/SEBoK"
+        "https://sebokwiki.org/wiki/Business_or_Mission_Analysis",
+        "https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf#page=33",
+        "https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf#page=32",
+        "https://sebokwiki.org/wiki/Stakeholder_Needs_Definition"
       ],
       "publishers": [
         "IREB",
@@ -52,8 +54,10 @@
         "S02"
       ],
       "source_urls": [
-        "https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf",
-        "https://sebokwiki.org/wiki/SEBoK"
+        "https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf#page=33",
+        "https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf#page=29",
+        "https://sebokwiki.org/wiki/System_Requirements_Definition",
+        "https://sebokwiki.org/wiki/Requirements_Management"
       ],
       "publishers": [
         "IREB",
@@ -86,8 +90,9 @@
         "S02"
       ],
       "source_urls": [
-        "https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf",
-        "https://sebokwiki.org/wiki/SEBoK"
+        "https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf#page=35",
+        "https://sebokwiki.org/wiki/Stakeholder_Needs_Definition",
+        "https://sebokwiki.org/wiki/System_Requirements_Definition"
       ],
       "publishers": [
         "IREB",
@@ -120,8 +125,10 @@
         "S02"
       ],
       "source_urls": [
-        "https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf",
-        "https://sebokwiki.org/wiki/SEBoK"
+        "https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf#page=44",
+        "https://sebokwiki.org/wiki/Stakeholder_Needs_Definition",
+        "https://hub.ireb.org/media/pages/resources/cpre-foundation-level-syllabus/9c084b1cfd-1787039954/cpre_foundationlevel_syllabus_en_v.3.3.0.pdf#page=41",
+        "https://sebokwiki.org/wiki/Requirements_Management"
       ],
       "publishers": [
         "IREB",
@@ -155,9 +162,14 @@
         "S05"
       ],
       "source_urls": [
-        "https://aws.amazon.com/architecture/",
-        "https://learn.microsoft.com/azure/architecture/",
-        "https://www.sei.cmu.edu/software-architecture/"
+        "https://www.sei.cmu.edu/software-architecture/",
+        "https://www.sei.cmu.edu/library/file_redirect/1998_005_001_16646.pdf#page=12",
+        "https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html",
+        "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#architecture-styles-as-constraints",
+        "https://learn.microsoft.com/en-us/azure/architecture/patterns/#select-a-pattern",
+        "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+        "https://learn.microsoft.com/en-us/azure/architecture/guide/",
+        "https://www.sei.cmu.edu/library/file_redirect/1998_005_001_16646.pdf#page=14"
       ],
       "publishers": [
         "Amazon Web Services",
@@ -193,9 +205,17 @@
         "S05"
       ],
       "source_urls": [
+        "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/",
+        "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#n-tier",
+        "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#web-queue-worker",
+        "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#microservices",
+        "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#event-driven-architecture",
+        "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#architecture-styles-as-constraints",
+        "https://www.sei.cmu.edu/library/file_redirect/1998_005_001_16646.pdf#page=14",
         "https://aws.amazon.com/architecture/",
-        "https://learn.microsoft.com/azure/architecture/",
-        "https://www.sei.cmu.edu/software-architecture/"
+        "https://www.sei.cmu.edu/software-architecture/",
+        "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#consider-challenges-and-benefits",
+        "https://learn.microsoft.com/en-us/azure/architecture/"
       ],
       "publishers": [
         "Amazon Web Services",
@@ -231,9 +251,15 @@
         "S05"
       ],
       "source_urls": [
+        "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#microservices",
+        "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#n-tier",
+        "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#event-driven-architecture",
+        "https://www.sei.cmu.edu/software-architecture/",
+        "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
         "https://aws.amazon.com/architecture/",
-        "https://learn.microsoft.com/azure/architecture/",
-        "https://www.sei.cmu.edu/software-architecture/"
+        "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/",
+        "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#architecture-styles-as-constraints",
+        "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#consider-challenges-and-benefits"
       ],
       "publishers": [
         "Amazon Web Services",
@@ -269,8 +295,12 @@
         "S05"
       ],
       "source_urls": [
-        "https://aws.amazon.com/architecture/",
-        "https://learn.microsoft.com/azure/architecture/",
+        "https://www.sei.cmu.edu/library/file_redirect/1998_005_001_16646.pdf#page=14",
+        "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html",
+        "https://learn.microsoft.com/en-us/azure/architecture/patterns/",
+        "https://learn.microsoft.com/en-us/azure/architecture/patterns/#select-a-pattern",
+        "https://docs.aws.amazon.com/wellarchitected/latest/framework/the-pillars-of-the-framework.html",
+        "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html#evolutionary-architecture",
         "https://www.sei.cmu.edu/software-architecture/"
       ],
       "publishers": [
@@ -307,9 +337,12 @@
         "S05"
       ],
       "source_urls": [
-        "https://aws.amazon.com/architecture/",
-        "https://learn.microsoft.com/azure/architecture/",
-        "https://www.sei.cmu.edu/software-architecture/"
+        "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html#architecture-governance-at-scale",
+        "https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html#evolutionary-architecture",
+        "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/#architecture-styles-as-constraints",
+        "https://www.sei.cmu.edu/software-architecture/",
+        "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/",
+        "https://www.sei.cmu.edu/library/file_redirect/1998_005_001_16646.pdf#page=14"
       ],
       "publishers": [
         "Amazon Web Services",
@@ -343,7 +376,11 @@
         "S06"
       ],
       "source_urls": [
-        "https://www.postgresql.org/docs/15/"
+        "https://www.postgresql.org/docs/15/ddl-basics.html",
+        "https://www.postgresql.org/docs/15/ddl-constraints.html#DDL-CONSTRAINTS-PRIMARY-KEYS",
+        "https://www.postgresql.org/docs/15/ddl-constraints.html#DDL-CONSTRAINTS-FK",
+        "https://www.postgresql.org/docs/15/ddl-schemas.html",
+        "https://www.postgresql.org/docs/15/ddl-constraints.html"
       ],
       "publishers": [
         "PostgreSQL Global Development Group"
@@ -373,7 +410,11 @@
         "S06"
       ],
       "source_urls": [
-        "https://www.postgresql.org/docs/15/"
+        "https://www.postgresql.org/docs/15/tutorial-transactions.html",
+        "https://www.postgresql.org/docs/15/transaction-iso.html",
+        "https://www.postgresql.org/docs/15/mvcc-serialization-failure-handling.html",
+        "https://www.postgresql.org/docs/15/explicit-locking.html#LOCKING-DEADLOCKS",
+        "https://www.postgresql.org/docs/15/mvcc.html"
       ],
       "publishers": [
         "PostgreSQL Global Development Group"
@@ -404,8 +445,12 @@
         "S07"
       ],
       "source_urls": [
-        "https://www.postgresql.org/docs/15/",
-        "https://github.com/pgvector/pgvector"
+        "https://www.postgresql.org/docs/15/indexes.html",
+        "https://www.postgresql.org/docs/15/indexes-types.html",
+        "https://www.postgresql.org/docs/15/indexes-examine.html",
+        "https://www.postgresql.org/docs/15/sql-explain.html",
+        "https://github.com/pgvector/pgvector/tree/v0.8.7#indexing",
+        "https://www.postgresql.org/docs/15/using-explain.html"
       ],
       "publishers": [
         "PostgreSQL Global Development Group",
@@ -438,8 +483,10 @@
         "S07"
       ],
       "source_urls": [
-        "https://www.postgresql.org/docs/15/",
-        "https://github.com/pgvector/pgvector"
+        "https://www.postgresql.org/docs/15/datatype-json.html",
+        "https://www.postgresql.org/docs/15/datatype-json.html#JSON-INDEXING",
+        "https://github.com/pgvector/pgvector/tree/v0.8.7",
+        "https://github.com/pgvector/pgvector/tree/v0.8.7#indexing"
       ],
       "publishers": [
         "PostgreSQL Global Development Group",
@@ -471,7 +518,8 @@
         "S06"
       ],
       "source_urls": [
-        "https://www.postgresql.org/docs/15/"
+        "https://www.postgresql.org/docs/15/backup.html",
+        "https://www.postgresql.org/docs/15/continuous-archiving.html"
       ],
       "publishers": [
         "PostgreSQL Global Development Group"
@@ -505,11 +553,19 @@
         "S26"
       ],
       "source_urls": [
-        "https://arxiv.org/abs/2407.13193",
-        "https://arxiv.org/abs/2005.11401",
+        "https://arxiv.org/html/2005.11401v4#S2",
+        "https://arxiv.org/html/2407.13193v4#S2",
+        "https://arxiv.org/html/2407.13193v4#S3.SS1",
+        "https://arxiv.org/html/2407.13193v4#S3.SS2",
+        "https://arxiv.org/html/2407.13193v4#S5.SS1",
+        "https://arxiv.org/html/2407.13193v4#S7.SS1",
+        "https://developers.llamaindex.ai/python/framework/module_guides/loading/node_parsers/",
+        "https://arxiv.org/html/2407.13193v4#S5",
+        "https://docs.ragas.io/en/stable/concepts/metrics/",
+        "https://arxiv.org/html/2407.13193v4#S7",
+        "https://arxiv.org/html/2005.11401v4#S6",
         "https://genai.owasp.org/top-10-for-llm-applications-2026/",
-        "https://docs.ragas.io/en/v0.4.4/",
-        "https://developers.llamaindex.ai/python/framework/module_guides/loading/node_parsers/"
+        "https://arxiv.org/html/2407.13193v4"
       ],
       "publishers": [
         "LlamaIndex project",
@@ -549,9 +605,11 @@
         "S26"
       ],
       "source_urls": [
-        "https://arxiv.org/abs/2407.13193",
+        "https://arxiv.org/html/2407.13193v4#S3.SS1",
+        "https://developers.llamaindex.ai/python/framework/module_guides/loading/node_parsers/",
         "https://aclanthology.org/2025.findings-naacl.114/",
-        "https://developers.llamaindex.ai/python/framework/module_guides/loading/node_parsers/"
+        "https://developers.llamaindex.ai/python/framework/module_guides/loading/node_parsers/#standalone-usage",
+        "https://arxiv.org/html/2407.13193v4#S7"
       ],
       "publishers": [
         "LlamaIndex project",
@@ -588,10 +646,13 @@
         "S28"
       ],
       "source_urls": [
-        "https://github.com/pgvector/pgvector",
-        "https://arxiv.org/abs/2407.13193",
+        "https://arxiv.org/html/2407.13193v4#S3.SS1",
+        "https://sbert.net/docs/sentence_transformer/usage/usage.html",
         "https://aclanthology.org/2023.eacl-main.148/",
-        "https://sbert.net/docs/sentence_transformer/usage/usage.html"
+        "https://github.com/pgvector/pgvector#querying",
+        "https://github.com/pgvector/pgvector#indexing",
+        "https://github.com/pgvector/pgvector",
+        "https://github.com/pgvector/pgvector/tree/v0.8.7"
       ],
       "publishers": [
         "Niklas Muennighoff; Nouamane Tazi; Loic Magne; Nils Reimers; Association for Computational Linguistics",
@@ -630,10 +691,15 @@
         "S29"
       ],
       "source_urls": [
-        "https://github.com/pgvector/pgvector",
-        "https://arxiv.org/abs/2407.13193",
+        "https://arxiv.org/html/2407.13193v4#S3.SS1",
+        "https://arxiv.org/html/2407.13193v4#S4.SS6",
+        "https://learn.microsoft.com/en-us/azure/search/hybrid-search-how-to-query",
+        "https://learn.microsoft.com/en-us/azure/search/hybrid-search-ranking",
         "https://arxiv.org/abs/2104.08663",
-        "https://learn.microsoft.com/en-us/azure/search/hybrid-search-how-to-query"
+        "https://github.com/pgvector/pgvector#indexing",
+        "https://arxiv.org/html/2407.13193v4#S7.SS1",
+        "https://arxiv.org/html/2407.13193v4#S4",
+        "https://github.com/pgvector/pgvector/tree/v0.8.7"
       ],
       "publishers": [
         "Microsoft Learn / Microsoft Azure AI Search",
@@ -674,12 +740,17 @@
         "S26"
       ],
       "source_urls": [
+        "https://arxiv.org/html/2407.13193v4#S5",
+        "https://arxiv.org/html/2407.13193v4#S7.SS1",
+        "https://arxiv.org/html/2407.13193v4#S5.SS4",
+        "https://docs.ragas.io/en/stable/concepts/metrics/",
+        "https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/faithfulness/",
+        "https://developers.llamaindex.ai/python/framework/module_guides/loading/node_parsers/",
+        "https://arxiv.org/html/2407.13193v4#S9",
+        "https://arxiv.org/html/2407.13193v4#S7.SS2",
         "https://genai.owasp.org/top-10-for-llm-applications-2026/",
-        "https://docs.ragas.io/en/v0.4.4/",
-        "https://arxiv.org/abs/2407.13193",
-        "https://arxiv.org/abs/2005.11401",
         "https://doi.org/10.6028/NIST.AI.600-1",
-        "https://developers.llamaindex.ai/python/framework/module_guides/loading/node_parsers/"
+        "https://arxiv.org/html/2005.11401v4"
       ],
       "publishers": [
         "LlamaIndex project",
@@ -719,7 +790,18 @@
         "S08"
       ],
       "source_urls": [
-        "https://docs.djangoproject.com/en/5.2/"
+        "https://docs.djangoproject.com/en/5.2/topics/db/models/#fields",
+        "https://docs.djangoproject.com/en/5.2/topics/db/models/#relationships",
+        "https://docs.djangoproject.com/en/5.2/topics/migrations/#the-commands",
+        "https://docs.djangoproject.com/en/5.2/topics/migrations/#workflow",
+        "https://docs.djangoproject.com/en/5.2/topics/migrations/#dependencies",
+        "https://docs.djangoproject.com/en/5.2/topics/migrations/#migration-files",
+        "https://docs.djangoproject.com/en/5.2/topics/migrations/#data-migrations",
+        "https://docs.djangoproject.com/en/5.2/topics/migrations/#historical-models",
+        "https://docs.djangoproject.com/en/5.2/topics/migrations/#transactions",
+        "https://docs.djangoproject.com/en/5.2/topics/migrations/#reversing-migrations",
+        "https://docs.djangoproject.com/en/5.2/topics/db/models/",
+        "https://docs.djangoproject.com/en/5.2/topics/migrations/"
       ],
       "publishers": [
         "Django Software Foundation"
@@ -749,7 +831,12 @@
         "S10"
       ],
       "source_urls": [
-        "https://developer.mozilla.org/en-US/docs/Web"
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods#safe_idempotent_and_cacheable_request_methods",
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/400",
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/401",
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/403",
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods",
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status"
       ],
       "publishers": [
         "Mozilla and MDN contributors"
@@ -779,7 +866,14 @@
         "S09"
       ],
       "source_urls": [
-        "https://www.django-rest-framework.org/"
+        "https://www.django-rest-framework.org/api-guide/serializers/#validation",
+        "https://www.django-rest-framework.org/api-guide/serializers/#object-level-validation",
+        "https://www.django-rest-framework.org/api-guide/serializers/#raising-an-exception-on-invalid-data",
+        "https://www.django-rest-framework.org/api-guide/exceptions/#exception-handling-in-rest-framework-views",
+        "https://www.django-rest-framework.org/api-guide/exceptions/#custom-exception-handling",
+        "https://www.django-rest-framework.org/api-guide/serializers/",
+        "https://www.django-rest-framework.org/api-guide/permissions/",
+        "https://www.django-rest-framework.org/api-guide/exceptions/"
       ],
       "publishers": [
         "Encode OSS / DRF maintainers"
@@ -811,9 +905,20 @@
         "S13"
       ],
       "source_urls": [
-        "https://docs.djangoproject.com/en/5.2/",
-        "https://www.django-rest-framework.org/",
-        "https://api-security.owasp.org/"
+        "https://www.django-rest-framework.org/api-guide/authentication/#how-authentication-is-determined",
+        "https://www.django-rest-framework.org/api-guide/permissions/#how-permissions-are-determined",
+        "https://www.django-rest-framework.org/api-guide/permissions/#object-level-permissions",
+        "https://www.django-rest-framework.org/api-guide/permissions/#limitations-of-object-level-permissions",
+        "https://docs.djangoproject.com/en/5.2/topics/security/#cross-site-request-forgery-csrf-protection",
+        "https://www.django-rest-framework.org/api-guide/authentication/#sessionauthentication",
+        "https://api-security.owasp.org/editions/2023/en/0xa1-broken-object-level-authorization/",
+        "https://api-security.owasp.org/editions/2023/en/0xa3-broken-object-property-level-authorization/",
+        "https://api-security.owasp.org/editions/2023/en/0xa4-unrestricted-resource-consumption/",
+        "https://api-security.owasp.org/editions/2023/en/0xa5-broken-function-level-authorization/",
+        "https://docs.djangoproject.com/en/5.2/topics/security/",
+        "https://www.django-rest-framework.org/api-guide/authentication/",
+        "https://www.django-rest-framework.org/api-guide/permissions/",
+        "https://api-security.owasp.org/editions/2023/en/0x11-t10/"
       ],
       "publishers": [
         "Django Software Foundation",
@@ -849,9 +954,16 @@
         "S13"
       ],
       "source_urls": [
-        "https://www.django-rest-framework.org/",
-        "https://developer.mozilla.org/en-US/docs/Web",
-        "https://api-security.owasp.org/"
+        "https://www.django-rest-framework.org/api-guide/pagination/#pagenumberpagination",
+        "https://www.django-rest-framework.org/api-guide/filtering/#filtering-against-the-current-user",
+        "https://www.django-rest-framework.org/api-guide/permissions/#limitations-of-object-level-permissions",
+        "https://api-security.owasp.org/editions/2023/en/0xa4-unrestricted-resource-consumption/",
+        "https://www.django-rest-framework.org/api-guide/versioning/#urlpathversioning",
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods#safe_idempotent_and_cacheable_request_methods",
+        "https://www.django-rest-framework.org/api-guide/pagination/",
+        "https://www.django-rest-framework.org/api-guide/filtering/",
+        "https://www.django-rest-framework.org/api-guide/versioning/",
+        "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods"
       ],
       "publishers": [
         "Encode OSS / DRF maintainers",
@@ -886,8 +998,9 @@
         "S14"
       ],
       "source_urls": [
-        "https://top10.owasp.org/",
-        "https://owasp.org/www-project-application-security-verification-standard/"
+        "https://top10.owasp.org/2025/A06_2025-Insecure_Design/",
+        "https://top10.owasp.org/2025/0x00_2025-Introduction/",
+        "https://asvs.owasp.org/"
       ],
       "publishers": [
         "OWASP Foundation",
@@ -921,9 +1034,9 @@
         "S14"
       ],
       "source_urls": [
-        "https://top10.owasp.org/",
-        "https://api-security.owasp.org/",
-        "https://owasp.org/www-project-application-security-verification-standard/"
+        "https://top10.owasp.org/2025/A01_2025-Broken_Access_Control/",
+        "https://api-security.owasp.org/editions/2023/en/0xa1-broken-object-level-authorization/",
+        "https://api-security.owasp.org/editions/2023/en/0xa3-broken-object-property-level-authorization/"
       ],
       "publishers": [
         "OWASP API Security Project",
@@ -958,8 +1071,10 @@
         "S14"
       ],
       "source_urls": [
-        "https://genai.owasp.org/top-10-for-llm-applications-2026/",
-        "https://owasp.org/www-project-application-security-verification-standard/"
+        "https://genai.owasp.org/llm2026/llm012026-prompt-injection/",
+        "https://genai.owasp.org/llm2026/llm052026-data-and-model-poisoning/",
+        "https://genai.owasp.org/llm2026/llm092026-vector-and-embedding-weaknesses/",
+        "https://genai.owasp.org/llm2026/llm022026-sensitive-information-disclosure/"
       ],
       "publishers": [
         "OWASP Foundation / ASVS project",
@@ -992,8 +1107,10 @@
         "S14"
       ],
       "source_urls": [
-        "https://top10.owasp.org/",
-        "https://owasp.org/www-project-application-security-verification-standard/"
+        "https://top10.owasp.org/2025/A05_2025-Injection/",
+        "https://top10.owasp.org/2025/A02_2025-Security_Misconfiguration/",
+        "https://top10.owasp.org/2025/A04_2025-Cryptographic_Failures/",
+        "https://top10.owasp.org/2025/A09_2025-Security_Logging_and_Alerting_Failures/"
       ],
       "publishers": [
         "OWASP Foundation",
@@ -1028,10 +1145,15 @@
         "S15"
       ],
       "source_urls": [
-        "https://top10.owasp.org/",
-        "https://api-security.owasp.org/",
-        "https://owasp.org/www-project-application-security-verification-standard/",
-        "https://genai.owasp.org/top-10-for-llm-applications-2026/"
+        "https://top10.owasp.org/2025/0x00_2025-Introduction/",
+        "https://top10.owasp.org/2025/A03_2025-Software_Supply_Chain_Failures/",
+        "https://top10.owasp.org/2025/A08_2025-Software_or_Data_Integrity_Failures/",
+        "https://genai.owasp.org/llm2026/llm042026-supply-chain/",
+        "https://genai.owasp.org/llm2026/llm052026-data-and-model-poisoning/",
+        "https://api-security.owasp.org/editions/2023/en/0xa4-unrestricted-resource-consumption/",
+        "https://genai.owasp.org/llm2026/llm062026-unbounded-consumption/",
+        "https://top10.owasp.org/2025/A10_2025-Mishandling_of_Exceptional_Conditions/",
+        "https://top10.owasp.org/2025/A09_2025-Security_Logging_and_Alerting_Failures/"
       ],
       "publishers": [
         "OWASP API Security Project",
@@ -1067,7 +1189,9 @@
         "S16"
       ],
       "source_urls": [
-        "https://docs.pytest.org/en/stable/"
+        "https://docs.pytest.org/en/stable/how-to/fixtures.html",
+        "https://docs.pytest.org/en/stable/changelog.html",
+        "https://docs.pytest.org/en/stable/how-to/parametrize.html"
       ],
       "publishers": [
         "pytest maintainers"
@@ -1097,7 +1221,15 @@
         "S17"
       ],
       "source_urls": [
-        "https://docs.ragas.io/en/v0.4.4/"
+        "https://docs.ragas.io/en/v0.4.4/concepts/metrics/available_metrics/",
+        "https://docs.ragas.io/en/v0.4.4/concepts/metrics/available_metrics/context_precision/",
+        "https://docs.ragas.io/en/v0.4.4/concepts/metrics/available_metrics/context_recall/",
+        "https://docs.ragas.io/en/v0.4.4/concepts/metrics/available_metrics/context_entities_recall/",
+        "https://docs.ragas.io/en/v0.4.4/concepts/metrics/available_metrics/faithfulness/",
+        "https://docs.ragas.io/en/v0.4.4/concepts/metrics/available_metrics/answer_relevance/",
+        "https://docs.ragas.io/en/v0.4.4/concepts/metrics/available_metrics/noise_sensitivity/",
+        "https://docs.ragas.io/en/v0.4.4/concepts/metrics/",
+        "https://pypi.org/project/ragas/0.4.4/"
       ],
       "publishers": [
         "Ragas maintainers / project"
@@ -1127,7 +1259,11 @@
         "S24"
       ],
       "source_urls": [
-        "https://arxiv.org/abs/2104.08663"
+        "https://arxiv.org/html/2104.08663v4#S3.SS1",
+        "https://arxiv.org/html/2104.08663v4#S4",
+        "https://arxiv.org/html/2104.08663v4#S3.SS3",
+        "https://arxiv.org/html/2104.08663v4#A2",
+        "https://arxiv.org/html/2104.08663v4#A5"
       ],
       "publishers": [
         "Nandan Thakur et al.; arXiv; NeurIPS 2021 Dataset and Benchmark Track"
@@ -1157,7 +1293,12 @@
         "S27"
       ],
       "source_urls": [
-        "https://aclanthology.org/2023.eacl-main.148/"
+        "https://aclanthology.org/2023.eacl-main.148/",
+        "https://docs.mteb.org/overview/",
+        "https://docs.mteb.org/get_started/usage/selecting_tasks/",
+        "https://docs.mteb.org/overview/available_benchmarks/",
+        "https://arxiv.org/html/2104.08663v4#S3",
+        "https://docs.ragas.io/en/v0.4.4/concepts/metrics/available_metrics/"
       ],
       "publishers": [
         "Niklas Muennighoff; Nouamane Tazi; Loic Magne; Nils Reimers; Association for Computational Linguistics"
@@ -1190,10 +1331,15 @@
         "S27"
       ],
       "source_urls": [
-        "https://docs.pytest.org/en/stable/",
-        "https://docs.ragas.io/en/v0.4.4/",
-        "https://arxiv.org/abs/2104.08663",
-        "https://aclanthology.org/2023.eacl-main.148/"
+        "https://docs.pytest.org/en/stable/how-to/fixtures.html",
+        "https://docs.pytest.org/en/stable/how-to/parametrize.html",
+        "https://docs.ragas.io/en/v0.4.4/concepts/metrics/available_metrics/",
+        "https://arxiv.org/html/2104.08663v4#S3.SS1",
+        "https://aclanthology.org/2023.eacl-main.148/",
+        "https://docs.pytest.org/en/stable/changelog.html",
+        "https://docs.ragas.io/en/v0.4.4/concepts/metrics/",
+        "https://arxiv.org/html/2104.08663v4#A2",
+        "https://arxiv.org/html/2104.08663v4#A5"
       ],
       "publishers": [
         "Nandan Thakur et al.; arXiv; NeurIPS 2021 Dataset and Benchmark Track",
@@ -1230,8 +1376,9 @@
         "S24"
       ],
       "source_urls": [
-        "https://docs.ragas.io/en/v0.4.4/",
-        "https://arxiv.org/abs/2104.08663"
+        "https://arxiv.org/html/2104.08663v4#S3.SS3",
+        "https://docs.ragas.io/en/v0.4.4/concepts/metrics/available_metrics/context_precision/",
+        "https://docs.ragas.io/en/v0.4.4/concepts/metrics/available_metrics/context_recall/"
       ],
       "publishers": [
         "Nandan Thakur et al.; arXiv; NeurIPS 2021 Dataset and Benchmark Track",
@@ -1264,8 +1411,10 @@
         "S09"
       ],
       "source_urls": [
-        "https://docs.djangoproject.com/en/5.2/",
-        "https://www.django-rest-framework.org/"
+        "https://docs.djangoproject.com/en/5.2/topics/testing/",
+        "https://docs.djangoproject.com/en/5.2/topics/testing/overview/",
+        "https://docs.djangoproject.com/en/5.2/topics/testing/tools/",
+        "https://www.django-rest-framework.org/api-guide/testing/"
       ],
       "publishers": [
         "Django Software Foundation",
@@ -1334,6 +1483,7 @@
       ],
       "source_urls": [
         "https://www.w3.org/TR/WCAG22/#error-identification",
+        "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/label",
         "https://www.w3.org/TR/WCAG22/#labels-or-instructions",
         "https://www.w3.org/TR/WCAG22/#error-suggestion",
         "https://www.w3.org/TR/WCAG22/#status-messages"

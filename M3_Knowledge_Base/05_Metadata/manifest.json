@@ -84,8 +84,8 @@
     },
     {
       "path": "05_Metadata/documents.json",
-      "sha256": "ff2caa0606d181f25fb97789ce9bfe18b1d4307d04b4c6fd406d7f4be88c7e4f",
-      "bytes": 58631
+      "sha256": "47d6c3be3ca029b3fe900cf940fadce6427dd59f5513a50acb407dbf681b175e",
+      "bytes": 72275
     },
     {
       "path": "05_Metadata/domains.json",
@@ -149,8 +149,8 @@
     },
     {
       "path": "06_Reports/COLLECTION_PROGRESS.md",
-      "sha256": "2b5590e456400c3ede60e5e8c3676db584388ca6b7073d266d65034dd6efe96b",
-      "bytes": 13982
+      "sha256": "21a45b25c9769170d7ee08f661705f503c78add22fd7cbc106431dbf335ff89c",
+      "bytes": 13918
     },
     {
       "path": "README.md",
